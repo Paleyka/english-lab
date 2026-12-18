@@ -1,0 +1,291 @@
+# CONTENT_REPORT
+
+_Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:21:13.722Z. Do not edit by hand._
+
+## How things are counted
+
+- **Authored items** — unique source items written by hand (one sentence/text/set). Two items never share the same text.
+- **Playable variants** — the same authored gap item can be played in several mechanics (multiple choice, tap-in-sentence, typing, drag & drop, correct/incorrect, find the mistake). Variants are listed separately and are **not** counted as unique items.
+- Vocabulary questions are generated per word and per mechanic from the word entries (definition, examples, collocations, synonyms, antonyms, translation, typical mistake).
+
+## Totals vs targets
+
+| Content | Target | Actual | Missing |
+|---|---:|---:|---:|
+| Grammar subtopics | 150 | 168 | ✅ 0 |
+| Vocabulary topics (thematic) | 90 | 0 | ❌ 90 |
+| Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
+| Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 0 | ❌ 8,000 |
+| Lexical units (all collections) | 3,000 | 0 | ❌ 3,000 |
+| Phrasal verbs | 300 | 0 | ❌ 300 |
+| Collocations | 500 | 0 | ❌ 500 |
+| Interactive texts | 150 | 10 | ❌ 140 |
+| Full tests | 50 | 50 | ✅ 0 |
+| Exercise mechanics (incl. Timed Challenge mode) | 18 | 18 | ✅ 0 |
+| Discussion questions | 500 | 466 | ❌ 34 |
+
+## Exercises by mechanic (playable variants)
+
+| Mechanic | Count |
+|---|---:|
+| correct_incorrect | 1801 |
+| find_mistake | 1801 |
+| click_option | 1489 |
+| multiple_choice | 1383 |
+| fill_gap | 1383 |
+| drag_drop | 1383 |
+| transformation | 165 |
+| context_detective | 106 |
+| sentence_builder | 58 |
+| meaning_difference | 21 |
+| sorting | 13 |
+| matching | 12 |
+| interactive_text | 10 |
+| error_paragraph | 10 |
+| dialogue | 5 |
+| multi_select | 5 |
+| odd_one_out | 2 |
+| timed_challenge (mode over any items) | — |
+
+## Grammar by subtopic
+
+Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈ 60) + challenge + 20-question test.
+
+| Category | Subtopic | Level | Authored items | Playable | Missing to 60 authored |
+|---|---|---|---:|---:|---:|
+| Present Tenses | Present Simple | B1 | 25 | 102 | 35 |
+| Present Tenses | Present Continuous | B1 | 23 | 94 | 37 |
+| Present Tenses | Present Simple vs Present Continuous | B1 | 23 | 84 | 37 |
+| Present Tenses | State and Action Verbs | B1+ | 22 | 93 | 38 |
+| Present Tenses | Present Perfect | B1 | 26 | 102 | 34 |
+| Present Tenses | Present Perfect Continuous | B1+ | 21 | 86 | 39 |
+| Present Tenses | Present Perfect vs Past Simple | B1 | 24 | 95 | 36 |
+| Present Tenses | Present Perfect Simple vs Continuous | B2 | 19 | 83 | 41 |
+| Present Tenses | Already, Yet, Still, Just | B1 | 21 | 81 | 39 |
+| Present Tenses | For and Since | B1 | 17 | 75 | 43 |
+| Present Tenses | Been vs Gone | B1 | 13 | 62 | 47 |
+| Present Tenses | Mixed Present Tenses | B1+ | 14 | 69 | 46 |
+| Past Tenses | Past Simple | B1 | 22 | 92 | 38 |
+| Past Tenses | Past Continuous | B1 | 20 | 84 | 40 |
+| Past Tenses | Past Simple vs Past Continuous | B1 | 18 | 71 | 42 |
+| Past Tenses | Past Perfect | B1+ | 19 | 78 | 41 |
+| Past Tenses | Past Perfect Continuous | B2 | 16 | 70 | 44 |
+| Past Tenses | Narrative Tenses | B1+ | 15 | 68 | 45 |
+| Past Tenses | Used to | B1 | 18 | 72 | 42 |
+| Past Tenses | Would for Past Habits | B2 | 13 | 61 | 47 |
+| Past Tenses | Used to vs Be Used to vs Get Used to | B2 | 17 | 71 | 43 |
+| Past Tenses | Mixed Past Tenses | B1+ | 14 | 61 | 46 |
+| Future Forms | Will | B1 | 18 | 77 | 42 |
+| Future Forms | Be Going to | B1 | 16 | 70 | 44 |
+| Future Forms | Present Continuous for Future Arrangements | B1 | 14 | 62 | 46 |
+| Future Forms | Present Simple for Timetables | B1 | 11 | 54 | 49 |
+| Future Forms | Future Continuous | B1+ | 14 | 62 | 46 |
+| Future Forms | Future Perfect | B2 | 13 | 56 | 47 |
+| Future Forms | Future Perfect Continuous | B2+ | 9 | 42 | 51 |
+| Future Forms | Future Time Clauses | B1+ | 16 | 70 | 44 |
+| Future Forms | Predictions and Intentions | B1+ | 16 | 65 | 44 |
+| Future Forms | Future in the Past | B2+ | 12 | 55 | 48 |
+| Future Forms | Mixed Future Forms | B1+ | 12 | 57 | 48 |
+| Modal Verbs | Can, Could, Be Able to | B1 | 15 | 64 | 45 |
+| Modal Verbs | Must and Have to | B1 | 16 | 65 | 44 |
+| Modal Verbs | Mustn't vs Don't Have to | B1 | 14 | 57 | 46 |
+| Modal Verbs | Should and Ought to | B1 | 14 | 58 | 46 |
+| Modal Verbs | May, Might and Could | B1 | 13 | 56 | 47 |
+| Modal Verbs | Modal Verbs of Deduction | B2 | 18 | 72 | 42 |
+| Modal Verbs | Modal Verbs of Obligation | B1+ | 14 | 58 | 46 |
+| Modal Verbs | Modal Verbs of Permission | B1 | 13 | 57 | 47 |
+| Modal Verbs | Modal Verbs of Possibility | B1+ | 11 | 54 | 49 |
+| Modal Verbs | Should Have Done | B1+ | 14 | 58 | 46 |
+| Modal Verbs | Could Have Done | B2 | 13 | 56 | 47 |
+| Modal Verbs | Must Have Done | B2 | 11 | 49 | 49 |
+| Modal Verbs | Needn't Have Done | B2 | 12 | 50 | 48 |
+| Modal Verbs | Past Modals | B2 | 13 | 60 | 47 |
+| Modal Verbs | Mixed Modal Verbs | B1+ | 12 | 59 | 48 |
+| Conditionals and Unreal Situations | Zero Conditional | B1 | 12 | 54 | 48 |
+| Conditionals and Unreal Situations | First Conditional | B1 | 15 | 63 | 45 |
+| Conditionals and Unreal Situations | Second Conditional | B1 | 18 | 72 | 42 |
+| Conditionals and Unreal Situations | Third Conditional | B1+ | 16 | 65 | 44 |
+| Conditionals and Unreal Situations | Mixed Conditionals | B2 | 13 | 56 | 47 |
+| Conditionals and Unreal Situations | Unless | B1+ | 12 | 50 | 48 |
+| Conditionals and Unreal Situations | Provided That and As Long As | B2 | 11 | 49 | 49 |
+| Conditionals and Unreal Situations | In Case vs If | B2 | 11 | 49 | 49 |
+| Conditionals and Unreal Situations | I Wish | B1+ | 15 | 64 | 45 |
+| Conditionals and Unreal Situations | If Only | B2 | 9 | 41 | 51 |
+| Conditionals and Unreal Situations | Would Rather | B2 | 13 | 52 | 47 |
+| Conditionals and Unreal Situations | It's Time | B2 | 10 | 43 | 50 |
+| Conditionals and Unreal Situations | Hypothetical Situations | B2 | 12 | 55 | 48 |
+| Conditionals and Unreal Situations | Conditionals Review | B1+ | 12 | 49 | 48 |
+| Passive Voice | Present Passive | B1 | 16 | 65 | 44 |
+| Passive Voice | Past Passive | B1 | 14 | 62 | 46 |
+| Passive Voice | Future Passive | B1+ | 11 | 49 | 49 |
+| Passive Voice | Perfect Passive | B2 | 11 | 49 | 49 |
+| Passive Voice | Passive with Modal Verbs | B1+ | 12 | 50 | 48 |
+| Passive Voice | Active vs Passive | B1+ | 13 | 56 | 47 |
+| Passive Voice | Have Something Done | B1+ | 12 | 50 | 48 |
+| Passive Voice | Get Something Done | B1+ | 10 | 43 | 50 |
+| Passive Voice | Reporting Passive | B2 | 12 | 50 | 48 |
+| Passive Voice | Personal and Impersonal Passive | B2+ | 10 | 42 | 50 |
+| Passive Voice | Mixed Passive Structures | B2 | 11 | 48 | 49 |
+| Reported Speech | Reported Statements | B1+ | 16 | 65 | 44 |
+| Reported Speech | Reported Questions | B1+ | 15 | 59 | 45 |
+| Reported Speech | Reported Commands | B1+ | 10 | 43 | 50 |
+| Reported Speech | Reported Requests | B1+ | 8 | 35 | 52 |
+| Reported Speech | Reporting Verbs | B2 | 17 | 71 | 43 |
+| Reported Speech | Changes in Time Expressions | B1+ | 10 | 48 | 50 |
+| Reported Speech | Say vs Tell | B1 | 13 | 57 | 47 |
+| Reported Speech | Mixed Reported Speech | B2 | 11 | 48 | 49 |
+| Gerunds and Infinitives | Verb + Gerund | B1 | 18 | 77 | 42 |
+| Gerunds and Infinitives | Verb + Infinitive | B1 | 16 | 70 | 44 |
+| Gerunds and Infinitives | Verb + Object + Infinitive | B1+ | 12 | 55 | 48 |
+| Gerunds and Infinitives | Bare Infinitive | B1+ | 13 | 57 | 47 |
+| Gerunds and Infinitives | Gerund after Prepositions | B1+ | 16 | 70 | 44 |
+| Gerunds and Infinitives | Stop, Remember, Forget, Try, Regret | B2 | 17 | 70 | 43 |
+| Gerunds and Infinitives | Make, Let and Help | B1+ | 13 | 56 | 47 |
+| Gerunds and Infinitives | Infinitive of Purpose | B1 | 12 | 50 | 48 |
+| Gerunds and Infinitives | Perfect Infinitives | B2+ | 9 | 41 | 51 |
+| Gerunds and Infinitives | Mixed Gerunds and Infinitives | B1+ | 14 | 61 | 46 |
+| Articles and Determiners | A, An, The | B1 | 15 | 69 | 45 |
+| Articles and Determiners | Zero Article | B1 | 13 | 62 | 47 |
+| Articles and Determiners | Articles with Geographical Names | B1+ | 13 | 61 | 47 |
+| Articles and Determiners | General and Specific Meaning | B1+ | 11 | 54 | 49 |
+| Articles and Determiners | Countable and Uncountable Nouns | B1 | 14 | 63 | 46 |
+| Articles and Determiners | Some and Any | B1 | 11 | 54 | 49 |
+| Articles and Determiners | Much, Many and A Lot of | B1 | 12 | 56 | 48 |
+| Articles and Determiners | Few, A Few, Little, A Little | B1+ | 12 | 55 | 48 |
+| Articles and Determiners | Each and Every | B1+ | 11 | 49 | 49 |
+| Articles and Determiners | Both, Either and Neither | B1+ | 13 | 57 | 47 |
+| Articles and Determiners | All, Most, None | B1+ | 10 | 47 | 50 |
+| Articles and Determiners | Other, Another, Others, The Other | B1+ | 11 | 50 | 49 |
+| Articles and Determiners | So and Such | B1+ | 12 | 54 | 48 |
+| Articles and Determiners | Too and Enough | B1 | 14 | 58 | 46 |
+| Adjectives and Adverbs | Adjectives vs Adverbs | B1 | 16 | 70 | 44 |
+| Adjectives and Adverbs | Position of Adverbs | B1+ | 13 | 56 | 47 |
+| Adjectives and Adverbs | Adverbs of Frequency | B1 | 11 | 49 | 49 |
+| Adjectives and Adverbs | Adverbs of Degree | B1+ | 10 | 48 | 50 |
+| Adjectives and Adverbs | Comparative Adjectives | B1 | 12 | 55 | 48 |
+| Adjectives and Adverbs | Superlative Adjectives | B1 | 12 | 51 | 48 |
+| Adjectives and Adverbs | As … As | B1 | 11 | 48 | 49 |
+| Adjectives and Adverbs | Comparative Structures | B2 | 10 | 47 | 50 |
+| Adjectives and Adverbs | The More … The More | B2 | 10 | 42 | 50 |
+| Adjectives and Adverbs | Gradable and Non-gradable Adjectives | B2 | 10 | 47 | 50 |
+| Adjectives and Adverbs | Strong Adjectives | B2 | 10 | 51 | 50 |
+| Adjectives and Adverbs | Adjectives Ending in -ed and -ing | B1 | 14 | 58 | 46 |
+| Adjectives and Adverbs | Order of Adjectives | B1+ | 10 | 42 | 50 |
+| Adjectives and Adverbs | Hard vs Hardly, Late vs Lately | B1+ | 12 | 55 | 48 |
+| Adjectives and Adverbs | Mixed Adjectives and Adverbs | B1+ | 10 | 47 | 50 |
+| Prepositions | Prepositions of Time | B1 | 15 | 69 | 45 |
+| Prepositions | Prepositions of Place | B1 | 14 | 68 | 46 |
+| Prepositions | Prepositions of Movement | B1 | 13 | 62 | 47 |
+| Prepositions | Adjective + Preposition | B1+ | 15 | 69 | 45 |
+| Prepositions | Verb + Preposition | B1+ | 14 | 68 | 46 |
+| Prepositions | Noun + Preposition | B2 | 12 | 59 | 48 |
+| Prepositions | Dependent Prepositions | B2 | 11 | 53 | 49 |
+| Prepositions | Prepositional Phrases | B2 | 12 | 59 | 48 |
+| Prepositions | Common Preposition Mistakes | B1+ | 13 | 61 | 47 |
+| Relative Clauses | Who, Which, That | B1 | 14 | 58 | 46 |
+| Relative Clauses | Whose, Where, When | B1+ | 14 | 58 | 46 |
+| Relative Clauses | Defining Relative Clauses | B1+ | 9 | 41 | 51 |
+| Relative Clauses | Non-defining Relative Clauses | B2 | 11 | 48 | 49 |
+| Relative Clauses | Omitting Relative Pronouns | B2 | 11 | 39 | 49 |
+| Relative Clauses | Prepositions in Relative Clauses | B2 | 10 | 43 | 50 |
+| Relative Clauses | Reduced Relative Clauses | B2+ | 11 | 48 | 49 |
+| Linking Words and Complex Sentences | Although, Even Though, Despite | B1+ | 14 | 58 | 46 |
+| Linking Words and Complex Sentences | However and Nevertheless | B1+ | 9 | 41 | 51 |
+| Linking Words and Complex Sentences | Because, Since, As | B1 | 9 | 41 | 51 |
+| Linking Words and Complex Sentences | Because of and Due to | B1+ | 11 | 49 | 49 |
+| Linking Words and Complex Sentences | So That and In Order to | B1+ | 11 | 48 | 49 |
+| Linking Words and Complex Sentences | Therefore and As a Result | B1+ | 9 | 41 | 51 |
+| Linking Words and Complex Sentences | Whereas and While | B2 | 8 | 35 | 52 |
+| Linking Words and Complex Sentences | Addition and Contrast | B1+ | 10 | 47 | 50 |
+| Linking Words and Complex Sentences | Cause and Effect | B2 | 9 | 41 | 51 |
+| Linking Words and Complex Sentences | Purpose and Result | B2 | 9 | 41 | 51 |
+| Linking Words and Complex Sentences | Concession | B2+ | 11 | 48 | 49 |
+| Linking Words and Complex Sentences | Mixed Linking Words | B2 | 9 | 36 | 51 |
+| Questions and Sentence Structure | Direct Questions | B1 | 14 | 57 | 46 |
+| Questions and Sentence Structure | Indirect Questions | B1+ | 12 | 50 | 48 |
+| Questions and Sentence Structure | Subject and Object Questions | B1+ | 11 | 48 | 49 |
+| Questions and Sentence Structure | Question Tags | B1+ | 13 | 62 | 47 |
+| Questions and Sentence Structure | Negative Questions | B2 | 8 | 40 | 52 |
+| Questions and Sentence Structure | Word Order | B1 | 11 | 43 | 49 |
+| Questions and Sentence Structure | Subject-Verb Agreement | B1+ | 13 | 62 | 47 |
+| Questions and Sentence Structure | Auxiliary Verbs | B1+ | 10 | 48 | 50 |
+| Questions and Sentence Structure | So Do I and Neither Do I | B1 | 10 | 52 | 50 |
+| Questions and Sentence Structure | Embedded Questions | B2 | 9 | 41 | 51 |
+| Advanced Grammar | Inversion | B2+ | 15 | 63 | 45 |
+| Advanced Grammar | Cleft Sentences | B2+ | 12 | 54 | 48 |
+| Advanced Grammar | Participle Clauses | B2+ | 11 | 48 | 49 |
+| Advanced Grammar | Emphasis | B2+ | 10 | 48 | 50 |
+| Advanced Grammar | Substitution and Ellipsis | B2+ | 10 | 52 | 50 |
+| Advanced Grammar | Hedging | B2+ | 11 | 49 | 49 |
+| Advanced Grammar | Advanced Comparison | B2+ | 9 | 41 | 51 |
+| Advanced Grammar | Advanced Conditionals | B2+ | 11 | 48 | 49 |
+| Advanced Grammar | Formal and Informal Structures | B2 | 9 | 45 | 51 |
+| Advanced Grammar | Common Grammatical Mistakes | B2 | 13 | 56 | 47 |
+
+## Vocabulary by topic
+
+Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per topic.
+
+| Group | Topic | Kind | Words | Questions | Missing words (to 25) | Missing questions (to 80) |
+|---|---|---|---:|---:|---:|---:|
+
+## Tests
+
+| Test | Questions |
+|---|---:|
+| Present Tenses — Test A | 20 |
+| Past Tenses — Test A | 20 |
+| Future Forms — Test A | 20 |
+| Modal Verbs — Test A | 20 |
+| Conditionals and Unreal Situations — Test A | 20 |
+| Passive Voice — Test A | 20 |
+| Reported Speech — Test A | 20 |
+| Gerunds and Infinitives — Test A | 20 |
+| Articles and Determiners — Test A | 20 |
+| Adjectives and Adverbs — Test A | 20 |
+| Prepositions — Test A | 20 |
+| Relative Clauses — Test A | 20 |
+| Linking Words and Complex Sentences — Test A | 20 |
+| Questions and Sentence Structure — Test A | 20 |
+| Advanced Grammar — Test A | 20 |
+| Present Tenses — Test B | 20 |
+| Past Tenses — Test B | 20 |
+| Future Forms — Test B | 20 |
+| Modal Verbs — Test B | 20 |
+| Conditionals and Unreal Situations — Test B | 20 |
+| Passive Voice — Test B | 20 |
+| Reported Speech — Test B | 20 |
+| Gerunds and Infinitives — Test B | 20 |
+| Articles and Determiners — Test B | 20 |
+| Adjectives and Adverbs — Test B | 20 |
+| Prepositions — Test B | 20 |
+| Relative Clauses — Test B | 20 |
+| Linking Words and Complex Sentences — Test B | 20 |
+| Questions and Sentence Structure — Test B | 20 |
+| Advanced Grammar — Test B | 20 |
+| Grammar Level Check B1 | 30 |
+| Grammar Level Check B1+ | 30 |
+| Grammar Level Check B2 | 30 |
+| Mixed Progress Test 1 | 25 |
+| Mixed Progress Test 2 | 25 |
+| Mixed Progress Test 3 | 25 |
+| Mixed Progress Test 4 | 25 |
+| Mixed Progress Test 5 | 25 |
+| Mixed Progress Test 6 | 25 |
+| Mixed Progress Test 7 | 25 |
+| Mixed Progress Test 8 | 25 |
+| Mixed Progress Test 9 | 25 |
+| Mixed Progress Test 10 | 25 |
+| Mixed Progress Test 11 | 25 |
+| Mixed Progress Test 12 | 25 |
+| Mixed Progress Test 13 | 25 |
+| Mixed Progress Test 14 | 25 |
+| Mixed Progress Test 15 | 25 |
+| Mixed Progress Test 16 | 25 |
+| Mixed Progress Test 17 | 25 |
+
+## Validation
+
+- Errors: **0**
+- Warnings: **0**

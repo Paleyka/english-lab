@@ -1,0 +1,8 @@
+{
+  "name": "english-lab-ai-server",
+  "private": true,
+  "type": "module",
+  "description": "Optional server endpoint for the English Lab AI Exercise Generator. Keeps the Anthropic API key on the server.",
+  "scripts": { "start": "node ai-server.mjs" },
+  "dependencies": { "@anthropic-ai/sdk": "latest" }
+}
