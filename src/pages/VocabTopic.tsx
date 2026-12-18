@@ -84,7 +84,7 @@ export default function VocabTopic() {
             </div>
             <Toggle checked={p.settings.showRu} onChange={(v) => setSettings({ showRu: v })} label="Russian translation" />
           </div>
-          <div className="grid lg:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
             {words.map((w) => {
               const st = status(p.srs[w.id]);
               return (
@@ -100,7 +100,7 @@ export default function VocabTopic() {
         </div>
       )}
       {chunk && tab === 'practice' && (
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
           <Card className="p-5 bg-vocab/[0.05]" onClick={flash}>
             <div className="text-xs font-bold text-vocab">FLASHCARDS</div>
             <h3 className="font-bold mt-1.5">Learn the words</h3>

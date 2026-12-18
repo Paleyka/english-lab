@@ -58,7 +58,7 @@ export function SentenceBuilder({ q, value, onChange, checked, result, reveal, d
         {order.map((i) => {
           const used = built.includes(i);
           return (
-            <button key={i} disabled={disabled || used} onClick={() => onChange([...built, i])} data-testid="bank-token" className={cx('focus-ring px-3 py-1.5 rounded-[10px] border-[1.5px] font-semibold bg-card transition', used ? 'opacity-25 border-dashed border-line' : 'border-line hover:border-primary/60 hover:-translate-y-0.5')}>
+            <button key={i} disabled={disabled || used} onClick={() => onChange([...built, i])} data-testid="bank-token" data-idx={i} className={cx('focus-ring px-3 py-1.5 rounded-[10px] border-[1.5px] font-semibold bg-card transition', used ? 'opacity-25 border-dashed border-line' : 'border-line hover:border-primary/60 hover:-translate-y-0.5')}>
               {tokens[i]}
             </button>
           );

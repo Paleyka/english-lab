@@ -53,7 +53,7 @@ Return ONLY a JSON array. Each object: {"type", "question" (one gap as ___, or f
   return (
     <div>
       <PageHeader title="AI Exercise Generator" subtitle="Describe what you need and turn the result into an interactive, editable exercise set. The regular course never needs AI." />
-      <div className="grid lg:grid-cols-5 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
         <Card className="p-5 lg:col-span-2 space-y-3 h-fit">
           <Segmented value={f.category} onChange={(v) => setF({ ...f, category: v })} options={[{ value: 'grammar', label: 'Grammar' }, { value: 'vocabulary', label: 'Vocabulary' }]} />
           <label className="block text-sm font-semibold">

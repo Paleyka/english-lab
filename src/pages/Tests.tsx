@@ -26,7 +26,7 @@ export default function Tests() {
           { value: 'mixed', label: 'Mixed' },
         ]}
       />
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-5">
         {tests.map((t) => {
           const last = p.sessions.find((s) => s.testId === t.id);
           return (

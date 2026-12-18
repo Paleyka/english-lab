@@ -88,7 +88,7 @@ export default function Dashboard() {
         </div>
       </motion.div>
 
-      <div className="grid md:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
         <Card className="p-5 md:col-span-1 bg-gradient-to-br from-tests/[0.08] to-transparent">
           <div className="flex items-center gap-2 text-tests font-bold text-sm">
             <CalendarCheck size={16} /> Daily Challenge
@@ -125,14 +125,14 @@ export default function Dashboard() {
         </Card>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <Card className="p-5 lg:col-span-2">
           <div className="flex items-center justify-between mb-3">
             <h3 className="font-bold flex items-center gap-2">
               <Sparkles size={16} className="text-primary" /> Recommended for you
             </h3>
           </div>
-          <div className="grid sm:grid-cols-2 gap-2.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
             {recs.map((r) => (
               <Link key={r.id} to={`/${r.cat}/${r.id}`} className="focus-ring flex items-center gap-3 p-3 rounded-[14px] border border-line hover:border-primary/40 hover:bg-soft/60 transition">
                 <span className={`w-9 h-9 rounded-[10px] flex items-center justify-center ${r.cat === 'grammar' ? 'bg-grammar/10 text-grammar' : 'bg-vocab/10 text-vocab'}`}>{r.cat === 'grammar' ? <BookOpenCheck size={17} /> : <Languages size={17} />}</span>
@@ -178,7 +178,7 @@ export default function Dashboard() {
         </Card>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <Card className="p-5">
           <h3 className="font-bold flex items-center gap-2 mb-3">
             <Languages size={16} className="text-vocab" /> Words to review

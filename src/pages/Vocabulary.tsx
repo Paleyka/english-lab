@@ -25,7 +25,7 @@ export default function Vocabulary() {
           { value: 'special', label: 'Phrasal verbs, collocations & more' },
         ]}
       />
-      <div className="grid md:grid-cols-2 gap-4 mt-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
         {groups.map((g) => {
           const words = g.topics.reduce((n, t) => n + (t.counts.words || 0), 0);
           const learned = Object.entries(p.srs).filter(([k, r]) => g.topics.some((t) => k.startsWith(t.id + '__')) && r.box >= 2).length;

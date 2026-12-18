@@ -67,7 +67,7 @@ function Builder({ onSaved }: { onSaved: () => void }) {
     setItems(a);
   };
   return (
-    <div className="grid lg:grid-cols-5 gap-4">
+    <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
       <div className="lg:col-span-2 space-y-4">
         <Card className="p-5">
           <h3 className="font-bold mb-3">1 · Topics</h3>
@@ -190,7 +190,7 @@ function Collections() {
   };
   if (!p.collections.length) return <Card><Empty icon={<Presentation />} title="No saved sets" text="Build a set in the first tab and save it. It will appear here." /></Card>;
   return (
-    <div className="grid md:grid-cols-2 gap-3">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
       {p.collections.map((c) => (
         <Card key={c.id} className="p-5">
           <div className="flex items-start gap-2">
@@ -310,7 +310,7 @@ function Creator() {
     setF({ ...f, question: '', options: '', correct: '', acceptable: '', explanation: '', hint: '', original: '', keyword: '' });
   };
   return (
-    <div className="grid lg:grid-cols-2 gap-4">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
       <Card className="p-5 space-y-3">
         <Segmented value={type} onChange={setType} options={CREATE_TYPES} />
         {type === 'transformation' && (
@@ -388,7 +388,7 @@ function Importer() {
   useEffect(() => setRes(null), [text, kind]);
   const sample = kind === 'csv' ? CSV_TEMPLATE : JSON.stringify([normaliseQuestion({ id: 'my_pp_001', type: 'multiple_choice', topic: 'Present Perfect', level: 'B1', question: 'I _____ this company since 2019.', options: ['have worked for', 'work for', 'worked for', 'am working for'], correctAnswer: 'have worked for', explanation: 'We use the Present Perfect for situations that started in the past and continue in the present.', hint: "Pay attention to the word 'since'." })].map(({ id, type, topic, level, question, options, correctAnswer, explanation, hint }) => ({ id, type, topic, level, question, options, correctAnswer, explanation, hint })), null, 2);
   return (
-    <div className="grid lg:grid-cols-2 gap-4">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
       <Card className="p-5 space-y-3">
         <Segmented value={kind} onChange={setKind} options={[{ value: 'json', label: 'JSON' }, { value: 'csv', label: 'CSV' }]} />
         <textarea className="input w-full font-mono text-xs" rows={14} value={text} onChange={(e) => setText(e.target.value)} placeholder={`Paste ${kind.toUpperCase()} here or load a file`} data-testid="import-text" />

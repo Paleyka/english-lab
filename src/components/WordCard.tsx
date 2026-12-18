@@ -61,7 +61,7 @@ export function WordDetails({ w, compact }: { w: Word; compact?: boolean }) {
         ))}
       </ul>
       {!compact && (
-        <div className="grid sm:grid-cols-3 gap-3 text-sm">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm">
           {w.collocations.length > 0 && (
             <div>
               <div className="text-xs font-bold uppercase text-mute mb-1">Collocations</div>

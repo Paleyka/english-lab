@@ -125,7 +125,7 @@ export default function Progress() {
             </div>
           </Card>
 
-          <div className="grid lg:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
             <Card className="p-5 lg:col-span-2">
               <h3 className="font-bold mb-3">Activity calendar</h3>
               <div className="grid grid-flow-col grid-rows-7 gap-1 overflow-x-auto scrollbar-thin pb-1" role="img" aria-label="Activity calendar of the last 18 weeks">
@@ -171,7 +171,7 @@ export default function Progress() {
             </Card>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             <Card className="p-5">
               <h3 className="font-bold mb-1 flex items-center gap-2">
                 <BookOpen size={16} className="text-grammar" /> Grammar subtopics by status
@@ -222,7 +222,7 @@ export default function Progress() {
             </Card>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             <Card className="p-5">
               <h3 className="font-bold mb-3">Strengths</h3>
               {strengths.length === 0 ? <p className="text-sm text-mute">Answer at least 5 questions in a topic.</p> : <TopicBars rows={strengths} color="#19b77a" />}
@@ -248,7 +248,7 @@ export default function Progress() {
             </div>
           </Card>
 
-          <div className="grid lg:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
             <Card className="p-5">
               <h3 className="font-bold mb-3">Progress by topic</h3>
               <div className="max-h-80 overflow-auto scrollbar-thin space-y-2.5 pr-2">

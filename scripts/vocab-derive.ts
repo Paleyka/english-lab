@@ -39,9 +39,21 @@ function q(w: Word, kind: string, topic: string, extra: Partial<Question>): Ques
 }
 
 function distractorWords(w: Word, pool: Word[], n: number, salt: string): Word[] {
-  const same = pool.filter((x) => x.id !== w.id && POS_GROUP(x.pos) === POS_GROUP(w.pos) && x.word.toLowerCase() !== w.word.toLowerCase());
-  const other = pool.filter((x) => x.id !== w.id && !same.includes(x) && x.word.toLowerCase() !== w.word.toLowerCase());
-  return [...shuffle(same, w.id + salt), ...shuffle(other, w.id + salt)].slice(0, n);
+  // never offer the word itself, its synonyms/antonyms or duplicates as distractors
+  const banned = new Set([w.word, ...w.synonyms, ...w.antonyms].map((x) => x.toLowerCase()));
+  const ok = (x: Word) => x.id !== w.id && !banned.has(x.word.toLowerCase()) && !x.synonyms.some((s) => s.toLowerCase() === w.word.toLowerCase());
+  const same = pool.filter((x) => ok(x) && POS_GROUP(x.pos) === POS_GROUP(w.pos));
+  const other = pool.filter((x) => ok(x) && !same.includes(x));
+  const out: Word[] = [];
+  const seen = new Set<string>();
+  for (const x of [...shuffle(same, w.id + salt), ...shuffle(other, w.id + salt)]) {
+    const k = x.word.toLowerCase();
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(x);
+    if (out.length === n) break;
+  }
+  return out;
 }
 
 export function deriveVocab(words: Word[], topic: string, wider: Word[], discussion: string[]): Question[] {
@@ -132,8 +144,8 @@ export function deriveVocab(words: Word[], topic: string, wider: Word[], discuss
       const re = new RegExp(`\\b${head.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\w*`, 'i');
       const m = coll.match(re);
       if (m) {
-        const ds = distractorWords(w, pool, 3, 'coll').map((d) => d.word.split(' ')[0]);
-        if (ds.length === 3 && !ds.includes(m[0]))
+        const ds = Array.from(new Set(distractorWords(w, pool, 12, 'coll').map((d) => d.word.split(' ')[0].toLowerCase()))).filter((x) => x !== m[0].toLowerCase()).slice(0, 3);
+        if (ds.length === 3)
           out.push(
             q(w, 'coll', topic, {
               type: 'multiple_choice',

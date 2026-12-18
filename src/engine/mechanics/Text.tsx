@@ -10,7 +10,7 @@ function GapField({ q, i, value, set, checked, ok, reveal, disabled }: { q: Mech
     <span className="inline-flex items-baseline gap-1">
       <sup className="text-[0.65rem] font-bold text-primary">{i + 1}</sup>
       {g.options ? (
-        <select data-testid="text-select" className={cls} disabled={disabled} value={value} onChange={(e) => set(e.target.value)}>
+        <select data-testid="text-select" data-gap={i} className={cls} disabled={disabled} value={value} onChange={(e) => set(e.target.value)}>
           <option value="">…</option>
           {g.options
             .slice()
@@ -22,7 +22,7 @@ function GapField({ q, i, value, set, checked, ok, reveal, disabled }: { q: Mech
             ))}
         </select>
       ) : (
-        <input data-testid="text-input" className={cls} size={Math.max(8, value.length + 2)} disabled={disabled} value={value} onChange={(e) => set(e.target.value)} autoCapitalize="off" spellCheck={false} />
+        <input data-testid="text-input" data-gap={i} className={cls} size={Math.max(8, value.length + 2)} disabled={disabled} value={value} onChange={(e) => set(e.target.value)} autoCapitalize="off" spellCheck={false} />
       )}
       {g.base && <span className="text-primary text-sm">({g.base})</span>}
       {reveal && !ok && <span className="text-good text-sm font-semibold">[{g.answers[0]}]</span>}

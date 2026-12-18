@@ -16,7 +16,7 @@ export default function Mixed() {
   return (
     <div>
       <PageHeader title="Mixed Practice" subtitle="Combine any grammar and vocabulary topics into one training session." />
-      <div className="grid lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <Card className="p-5 lg:col-span-2">
           <div className="flex items-center justify-between mb-3">
             <h3 className="font-bold">Choose topics</h3>

@@ -45,7 +45,7 @@ export default function Mistakes() {
           <Empty icon={<CheckCircle2 />} title="No open mistakes" text="Great! Practise more topics — any mistakes will be collected here automatically." />
         </Card>
       ) : (
-        <div className="grid lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
           <Card className="p-5 h-fit">
             <h3 className="font-bold mb-3">By topic</h3>
             <ul className="space-y-2">

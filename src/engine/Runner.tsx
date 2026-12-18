@@ -180,12 +180,13 @@ export function Runner({ session, onExit }: { session: ActiveSession; onExit: ()
 
   const prev = () => i > 0 && setI(i - 1);
 
-  const check = useCallback(() => {
+  const check = useCallback((responseOverride?: unknown) => {
     if (!q || st.final) return;
-    if (!isAnswered(q, st.response)) return;
-    const res = grade(q, st.response);
+    const response = responseOverride !== undefined ? responseOverride : st.response;
+    if (!isAnswered(q, response)) return;
+    const res = grade(q, response);
     const attempts = st.attempts + 1;
-    const ns: QState = { ...st, checked: true, result: res, attempts };
+    const ns: QState = { ...st, response, checked: true, result: res, attempts };
     setFlash(res.correct ? 'good' : 'bad');
     setTimeout(() => setFlash(null), 500);
     if (res.correct) {
@@ -213,6 +214,10 @@ export function Runner({ session, onExit }: { session: ActiveSession; onExit: ()
 
   const setResponse = (v: unknown) => {
     if (st.final && !exam) return;
+    if (q?.type === 'flashcard' && !exam) {
+      check(v);
+      return;
+    }
     patch(i, { response: v, checked: false, result: exam ? undefined : st.result && !st.final ? undefined : st.result });
   };
 
@@ -347,7 +352,7 @@ export function Runner({ session, onExit }: { session: ActiveSession; onExit: ()
           <motion.div key={q.id + i} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.2 }}>
             <div className={cx('card p-5 sm:p-8 transition-shadow', flash === 'good' && 'ring-4 ring-good/25', flash === 'bad' && 'ring-4 ring-bad/20')}>
               <div className="text-sm font-semibold text-mute mb-5">{q.instruction}</div>
-              <Mech q={q} value={st.response} onChange={setResponse} checked={st.checked && !exam} result={st.result} reveal={(st.revealed && config.showAnswers !== false) || (st.revealed && teacher)} disabled={!exam && (!!st.final || (st.checked && !st.result?.correct))} onSubmit={() => (st.final ? next() : exam ? next() : check())} />
+              <Mech q={q} value={st.response} onChange={setResponse} checked={st.checked && !exam} result={st.result} reveal={(st.revealed && config.showAnswers !== false) || (st.revealed && teacher)} disabled={!exam && (!!st.final || (st.checked && !st.result?.correct))} onSubmit={() => (st.final ? next() : exam ? next() : q.type === 'flashcard' ? undefined : check())} />
             </div>
 
             {/* hint */}
@@ -431,7 +436,7 @@ export function Runner({ session, onExit }: { session: ActiveSession; onExit: ()
                   <SkipForward size={16} /> Skip
                 </Button>
               )}
-              <Button onClick={check} disabled={!isAnswered(q, st.response) || (st.checked && !st.result?.correct)} data-testid="check">
+              <Button onClick={() => check()} disabled={!isAnswered(q, st.response) || (st.checked && !st.result?.correct)} data-testid="check">
                 Check answer
               </Button>
             </>

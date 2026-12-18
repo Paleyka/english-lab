@@ -7,17 +7,14 @@ import { WordDetails, SpeakButton } from '../../components/WordCard';
 import { Button } from '../../components/ui';
 import type { MechProps } from './common';
 
-export function Flashcard({ q, onChange, disabled, onSubmit }: MechProps<string>) {
+export function Flashcard({ q, onChange, disabled }: MechProps<string>) {
   const [w, setW] = useState<Word | null>(null);
   const [flipped, setFlipped] = useState(false);
   useEffect(() => {
     setFlipped(false);
     loadTopic(q.topicId).then((c) => setW(c.words?.find((x) => x.id === q.wordId) || null));
   }, [q.id, q.topicId, q.wordId]);
-  const answer = (v: 'know' | 'again') => {
-    onChange(v);
-    setTimeout(() => onSubmit?.(), 0);
-  };
+  const answer = (v: 'know' | 'again') => onChange(v); // the runner grades flashcards immediately
   return (
     <div className="space-y-4">
       <div className="[perspective:1200px]">

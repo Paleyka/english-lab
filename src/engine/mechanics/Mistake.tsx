@@ -21,7 +21,7 @@ export function FindMistake({ q, value, onChange, checked, result, reveal, disab
           const sel = v.token === i;
           const showErr = reveal && errTok === i;
           return (
-            <button key={i} disabled={disabled} onClick={() => onChange({ token: i, correction: sel ? v.correction : '' })} data-testid="token" className={cx('focus-ring px-1 rounded-md transition border-b-2', sel ? (checked ? (result?.correct ? 'bg-good/15 border-good text-good' : 'bg-bad/15 border-bad text-bad') : 'bg-primary/15 border-primary text-primary') : showErr ? 'bg-bad/10 border-bad' : 'border-transparent hover:bg-soft hover:border-line')}>
+            <button key={i} disabled={disabled} onClick={() => onChange({ token: i, correction: sel ? v.correction : '' })} data-testid="token" data-idx={i} className={cx('focus-ring px-1 rounded-md transition border-b-2', sel ? (checked ? (result?.correct ? 'bg-good/15 border-good text-good' : 'bg-bad/15 border-bad text-bad') : 'bg-primary/15 border-primary text-primary') : showErr ? 'bg-bad/10 border-bad' : 'border-transparent hover:bg-soft hover:border-line')}>
               {t}
             </button>
           );
@@ -71,12 +71,13 @@ export function ErrorParagraph({ q, value, onChange, checked, result, reveal, di
           const partOk = checked && k !== undefined ? result?.parts?.[k] : undefined;
           return (
             <span key={i} className="inline-flex items-baseline">
-              <button disabled={disabled} onClick={() => toggle(i)} data-testid="token" className={cx('focus-ring px-0.5 rounded transition', flagged ? (checked ? (partOk ? 'bg-good/15 text-good line-through' : 'bg-bad/15 text-bad line-through') : 'bg-primary/15 text-primary line-through') : reveal && k !== undefined ? 'bg-bad/10 underline decoration-bad decoration-2' : 'hover:bg-soft')}>
+              <button disabled={disabled} onClick={() => toggle(i)} data-testid="token" data-idx={i} className={cx('focus-ring px-0.5 rounded transition', flagged ? (checked ? (partOk ? 'bg-good/15 text-good line-through' : 'bg-bad/15 text-bad line-through') : 'bg-primary/15 text-primary line-through') : reveal && k !== undefined ? 'bg-bad/10 underline decoration-bad decoration-2' : 'hover:bg-soft')}>
                 {t}
               </button>
               {flagged && (
                 <input
                   data-testid="correction"
+                  data-idx={i}
                   className="input py-0 px-2 mx-1 text-base w-28"
                   autoFocus
                   disabled={disabled}

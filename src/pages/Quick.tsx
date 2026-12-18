@@ -57,7 +57,7 @@ export default function Quick() {
         </div>
       </Card>
       <h2 className="text-lg font-bold mb-3">Practice modes</h2>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         <Mode icon={<CalendarCheck />} color="#f59e42" title="Daily Challenge" text="15 questions, new every day." onClick={() => run(async () => start({ kind: 'daily', title: `Daily Challenge · ${todayKey()}` }, await dailyChallenge()))} />
         <Mode icon={<Inf />} color="#635bff" title="Endless Practice" text="Never-ending shuffled questions with priority on weak topics. Stop whenever you like." onClick={() => run(async () => {
           const ids = await topicIds();

@@ -53,8 +53,8 @@ export default function Settings() {
         <p className="text-sm text-mute">Each profile has its own progress, mistakes and saved sets. Everything is stored locally in this browser (IndexedDB) — no registration needed.</p>
         <ul className="divide-y divide-line">
           {Object.values(profiles).map((x: Profile) => (
-            <li key={x.id} className="py-2.5 flex items-center gap-3">
-              <input className="input py-1.5 flex-1" defaultValue={x.name} onBlur={(e) => e.target.value.trim() && renameProfile(x.id, e.target.value.trim())} aria-label="Profile name" />
+            <li key={x.id} className="py-2.5 flex flex-wrap items-center gap-2 sm:gap-3">
+              <input className="input py-1.5 flex-1 min-w-0 basis-40" defaultValue={x.name} onBlur={(e) => e.target.value.trim() && renameProfile(x.id, e.target.value.trim())} aria-label="Profile name" />
               <span className="text-xs text-mute">{Object.values(x.days).reduce((n, d) => n + d.answered, 0)} answers</span>
               {x.id === p.id ? (
                 <span className="text-xs font-bold text-good flex items-center gap-1">

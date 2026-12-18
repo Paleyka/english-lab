@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:21:13.722Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:40:17.167Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,39 +13,40 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:21:13.72
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 0 | ❌ 90 |
+| Vocabulary topics (thematic) | 90 | 17 | ❌ 73 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 0 | ❌ 8,000 |
-| Lexical units (all collections) | 3,000 | 0 | ❌ 3,000 |
-| Phrasal verbs | 300 | 0 | ❌ 300 |
-| Collocations | 500 | 0 | ❌ 500 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 5,118 | ❌ 2,882 |
+| Lexical units (all collections) | 3,000 | 554 | ❌ 2,446 |
+| Phrasal verbs | 300 | 60 | ❌ 240 |
+| Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
-| Exercise mechanics (incl. Timed Challenge mode) | 18 | 18 | ✅ 0 |
-| Discussion questions | 500 | 466 | ❌ 34 |
+| Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
+| Discussion questions | 500 | 544 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| correct_incorrect | 1801 |
-| find_mistake | 1801 |
-| click_option | 1489 |
-| multiple_choice | 1383 |
-| fill_gap | 1383 |
-| drag_drop | 1383 |
+| multiple_choice | 4295 |
+| fill_gap | 2874 |
+| correct_incorrect | 1974 |
+| find_mistake | 1920 |
+| click_option | 1605 |
+| drag_drop | 1499 |
+| flashcard | 554 |
+| matching | 204 |
 | transformation | 165 |
 | context_detective | 106 |
 | sentence_builder | 58 |
-| meaning_difference | 21 |
-| sorting | 13 |
-| matching | 12 |
+| sorting | 33 |
+| meaning_difference | 23 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
-| dialogue | 5 |
+| dialogue | 9 |
 | multi_select | 5 |
-| odd_one_out | 2 |
+| odd_one_out | 4 |
 | timed_challenge (mode over any items) | — |
 
 ## Grammar by subtopic
@@ -229,6 +230,32 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 
 | Group | Topic | Kind | Words | Questions | Missing words (to 25) | Missing questions (to 80) |
 |---|---|---|---:|---:|---:|---:|
+| Everyday Life | Daily Routines and Habits | topic | 25 | 235 | 0 | 0 |
+| Everyday Life | Shopping | topic | 25 | 240 | 0 | 0 |
+| Everyday Life | Food and Cooking | topic | 25 | 243 | 0 | 0 |
+| Everyday Life | Travel and Tourism | topic | 25 | 231 | 0 | 0 |
+| Everyday Life | Health and Fitness | topic | 25 | 227 | 0 | 0 |
+| Everyday Life | Personal Finance | topic | 25 | 231 | 0 | 0 |
+| People and Relationships | Personality and Character | topic | 20 | 210 | 5 | 0 |
+| People and Relationships | Emotions and Feelings | topic | 20 | 207 | 5 | 0 |
+| Work and Career | Job Interviews and Recruitment | topic | 20 | 179 | 5 | 0 |
+| Work and Career | Workplace Communication and Remote Work | topic | 20 | 178 | 5 | 0 |
+| Business and Finance | Budgeting, Investment and Risk | topic | 20 | 188 | 5 | 0 |
+| Business and Finance | Marketing, Sales and Negotiation | topic | 20 | 182 | 5 | 0 |
+| Society and Modern Life | Social Issues and Urban Life | topic | 20 | 186 | 5 | 0 |
+| Technology and Science | Artificial Intelligence and Digital Life | topic | 20 | 182 | 5 | 0 |
+| Psychology and Personal Development | Motivation, Stress and Personal Growth | topic | 20 | 188 | 5 | 0 |
+| Nature and Environment | Climate Change and Sustainability | topic | 20 | 188 | 5 | 0 |
+| Culture and Media | Films, Series and the News | topic | 20 | 183 | 5 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Work and Study | phrasal | 20 | 171 | 5 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Everyday Life | phrasal | 20 | 180 | 5 | 0 |
+| Phrasal Verbs | Phrasal Verbs: People and Relationships | phrasal | 20 | 177 | 5 | 0 |
+| Collocations | Collocations: make, do, take, have, get | collocations | 20 | 175 | 5 | 0 |
+| Collocations | Collocations: Business and Work | collocations | 20 | 176 | 5 | 0 |
+| Commonly Confused Words | Commonly Confused Words | confused | 24 | 251 | 1 | 0 |
+| Word Formation | Prefixes, Suffixes and Word Families | formation | 20 | 229 | 5 | 0 |
+| Idioms and Functional English | Everyday and Business Idioms | idioms | 20 | 132 | 5 | 0 |
+| Idioms and Functional English | Functional English | functional | 20 | 149 | 5 | 0 |
 
 ## Tests
 
@@ -267,23 +294,23 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Grammar Level Check B1 | 30 |
 | Grammar Level Check B1+ | 30 |
 | Grammar Level Check B2 | 30 |
+| Everyday Life — Vocabulary Test | 20 |
+| People and Relationships — Vocabulary Test | 20 |
+| Work and Career — Vocabulary Test | 20 |
+| Business and Finance — Vocabulary Test | 20 |
+| Society and Modern Life — Vocabulary Test | 20 |
+| Technology and Science — Vocabulary Test | 20 |
+| Psychology and Personal Development — Vocabulary Test | 20 |
+| Nature and Environment — Vocabulary Test | 20 |
+| Culture and Media — Vocabulary Test | 20 |
+| Phrasal Verbs — Vocabulary Test | 20 |
+| Collocations — Vocabulary Test | 20 |
+| Commonly Confused Words — Vocabulary Test | 20 |
+| Word Formation — Vocabulary Test | 20 |
+| Idioms and Functional English — Vocabulary Test | 20 |
 | Mixed Progress Test 1 | 25 |
 | Mixed Progress Test 2 | 25 |
 | Mixed Progress Test 3 | 25 |
-| Mixed Progress Test 4 | 25 |
-| Mixed Progress Test 5 | 25 |
-| Mixed Progress Test 6 | 25 |
-| Mixed Progress Test 7 | 25 |
-| Mixed Progress Test 8 | 25 |
-| Mixed Progress Test 9 | 25 |
-| Mixed Progress Test 10 | 25 |
-| Mixed Progress Test 11 | 25 |
-| Mixed Progress Test 12 | 25 |
-| Mixed Progress Test 13 | 25 |
-| Mixed Progress Test 14 | 25 |
-| Mixed Progress Test 15 | 25 |
-| Mixed Progress Test 16 | 25 |
-| Mixed Progress Test 17 | 25 |
 
 ## Validation
 

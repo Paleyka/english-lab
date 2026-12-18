@@ -27,7 +27,7 @@ export default function Custom() {
   return (
     <div>
       <PageHeader title="Custom Practice" subtitle="Build exactly the session you need." />
-      <div className="grid lg:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
         <div className="lg:col-span-2 space-y-4">
           <Card className="p-5">
             <h3 className="font-bold mb-3">Topics <span className="text-mute font-normal text-sm">(none selected = all topics)</span></h3>

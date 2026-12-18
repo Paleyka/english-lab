@@ -55,7 +55,7 @@ export default function Grammar() {
                   </div>
                 </div>
               </div>
-              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
                 {subs.map((s) => {
                   const st = status(p.srs[s.id]);
                   const stat = ts.get(s.id);

@@ -80,7 +80,7 @@ export default function GrammarTopic() {
       />
 
       {tab === 'learn' && (
-        <div className="grid lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
           <div className="lg:col-span-2 space-y-4">
             <Card className="p-6">
               <p className="text-lg leading-relaxed">{L.summary}</p>
@@ -212,7 +212,7 @@ export default function GrammarTopic() {
           ) : sets.length === 0 ? (
             <Empty title="No exercises yet" />
           ) : (
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {sets.map((s, k) => {
                 const d = done(s.id);
                 return (

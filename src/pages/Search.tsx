@@ -28,7 +28,7 @@ export default function Search() {
       {res.grammar.length > 0 && (
         <section className="mb-8">
           <h2 className="font-bold mb-3">Grammar</h2>
-          <div className="grid sm:grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {res.grammar.map((t) => (
               <Link key={t.id} to={`/grammar/${t.id}`} className="card card-hover p-4 flex items-center gap-3" data-testid="search-result">
                 <div className="flex-1">
@@ -44,7 +44,7 @@ export default function Search() {
       {res.vocab.length > 0 && (
         <section className="mb-8">
           <h2 className="font-bold mb-3">Vocabulary topics</h2>
-          <div className="grid sm:grid-cols-2 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
             {res.vocab.map((t) => (
               <Link key={t.id} to={`/vocabulary/${t.id}`} className="card card-hover p-4 flex items-center gap-3" data-testid="search-result">
                 <div className="flex-1">
@@ -60,7 +60,7 @@ export default function Search() {
       {words && words.length > 0 && (
         <section>
           <h2 className="font-bold mb-3">Words</h2>
-          <div className="grid lg:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-3">
             {words.map((w) => (
               <Card key={w.id} className="p-5">
                 <WordDetails w={w} compact />
