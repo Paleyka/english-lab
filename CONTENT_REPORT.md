@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:39:04.997Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:41:19.162Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:39:04.99
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 4,469 | ❌ 5,531 |
-| Grammar questions — playable variants | 10,000 | 20,925 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 4,710 | ❌ 5,290 |
+| Grammar questions — playable variants | 10,000 | 22,101 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 57 | ❌ 93 |
+| Interactive texts | 150 | 62 | ❌ 88 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:39:04.99
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 15224 |
-| fill_gap | 11019 |
-| correct_incorrect | 4249 |
-| find_mistake | 4175 |
-| click_option | 3548 |
-| drag_drop | 3442 |
+| multiple_choice | 15405 |
+| fill_gap | 11200 |
+| correct_incorrect | 4460 |
+| find_mistake | 4386 |
+| click_option | 3729 |
+| drag_drop | 3623 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 269 |
-| sentence_builder | 115 |
+| transformation | 279 |
+| sentence_builder | 130 |
 | context_detective | 106 |
 | sorting | 87 |
-| interactive_text | 57 |
+| interactive_text | 62 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -108,11 +108,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Conditionals and Unreal Situations | First Conditional | B1 | 64 | 303 | 0 |
 | Conditionals and Unreal Situations | Second Conditional | B1 | 67 | 312 | 0 |
 | Conditionals and Unreal Situations | Third Conditional | B1+ | 65 | 305 | 0 |
-| Conditionals and Unreal Situations | Mixed Conditionals | B2 | 13 | 56 | 47 |
-| Conditionals and Unreal Situations | Unless | B1+ | 12 | 50 | 48 |
-| Conditionals and Unreal Situations | Provided That and As Long As | B2 | 11 | 49 | 49 |
-| Conditionals and Unreal Situations | In Case vs If | B2 | 11 | 49 | 49 |
-| Conditionals and Unreal Situations | I Wish | B1+ | 15 | 64 | 45 |
+| Conditionals and Unreal Situations | Mixed Conditionals | B2 | 61 | 290 | 0 |
+| Conditionals and Unreal Situations | Unless | B1+ | 60 | 284 | 0 |
+| Conditionals and Unreal Situations | Provided That and As Long As | B2 | 59 | 283 | 1 |
+| Conditionals and Unreal Situations | In Case vs If | B2 | 59 | 283 | 1 |
+| Conditionals and Unreal Situations | I Wish | B1+ | 64 | 304 | 0 |
 | Conditionals and Unreal Situations | If Only | B2 | 9 | 41 | 51 |
 | Conditionals and Unreal Situations | Would Rather | B2 | 13 | 52 | 47 |
 | Conditionals and Unreal Situations | It's Time | B2 | 10 | 43 | 50 |
