@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:16:30.064Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:18:00.603Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:16:30.06
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 81 | ❌ 9 |
+| Vocabulary topics (thematic) | 90 | 85 | ❌ 5 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 17,997 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 2,154 | ❌ 846 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 18,718 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 2,254 | ❌ 746 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 736 | ✅ 0 |
+| Discussion questions | 500 | 748 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 10884 |
-| fill_gap | 7192 |
-| flashcard | 2154 |
-| correct_incorrect | 2120 |
-| find_mistake | 2052 |
-| click_option | 1737 |
-| drag_drop | 1631 |
-| matching | 647 |
+| multiple_choice | 11224 |
+| fill_gap | 7455 |
+| flashcard | 2254 |
+| correct_incorrect | 2128 |
+| find_mistake | 2060 |
+| click_option | 1745 |
+| drag_drop | 1639 |
+| matching | 670 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 80 |
+| sorting | 83 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -248,6 +248,8 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Everyday Life | Cars and Driving | topic | 25 | 174 | 0 | 0 |
 | Everyday Life | Hotels and Holiday Accommodation | topic | 25 | 172 | 0 | 0 |
 | Everyday Life | Services, Repairs and Problems | topic | 25 | 187 | 0 | 0 |
+| Everyday Life | Illness and Medical Treatment | topic | 25 | 181 | 0 | 0 |
+| Everyday Life | Emergencies, Safety and Everyday Admin | topic | 25 | 181 | 0 | 0 |
 | People and Relationships | Personality and Character | topic | 20 | 210 | 5 | 0 |
 | People and Relationships | Emotions and Feelings | topic | 20 | 207 | 5 | 0 |
 | People and Relationships | Friendship | topic | 25 | 214 | 0 | 0 |
@@ -267,6 +269,8 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Work and Career | Meetings and Presentations | topic | 25 | 196 | 0 | 0 |
 | Work and Career | Emails and Phone Calls | topic | 25 | 188 | 0 | 0 |
 | Work and Career | Office Life | topic | 25 | 176 | 0 | 0 |
+| Work and Career | Industries and Sectors | topic | 25 | 187 | 0 | 0 |
+| Work and Career | Employee Rights and Working Conditions | topic | 25 | 172 | 0 | 0 |
 | Business and Finance | Budgeting, Investment and Risk | topic | 20 | 188 | 5 | 0 |
 | Business and Finance | Marketing, Sales and Negotiation | topic | 20 | 182 | 5 | 0 |
 | Business and Finance | Money and Banking | topic | 25 | 215 | 0 | 0 |
