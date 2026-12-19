@@ -22,6 +22,7 @@ export function validateQuestions(qs: Question[]): Issue[] {
     }
     if (q.correctAnswer === '' || (Array.isArray(q.correctAnswer) && q.correctAnswer.length === 0)) err(q.id, 'missing correct answer');
 
+    if (/[{}]/.test(q.question || '')) err(q.id, `stray braces in question (only one gap allowed per item): ${(q.question || '').slice(0, 70)}`);
     // duplicate content (same mechanic, same text) inside a topic
     if (q.type !== 'flashcard') {
       const key = `${q.topicId}|${q.type}|${basicNormalize((q.context || '') + q.question + (q.original || '') + (q.text || '') + JSON.stringify(q.pairs || q.groups || q.tokens || ''))}|${JSON.stringify(q.correctAnswer)}`;

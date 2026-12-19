@@ -25,7 +25,7 @@ export default extra({
       "I’ve {already|yet|still|ever} told you twice — please listen! # already = more times than necessary.",
       "Do you {still|yet|already|just} have my umbrella? # still = continuing possession.",
       "He’s been here for a year, but he {still|yet|already|just} can’t speak much German. # still + negative modal.",
-      "Have they {yet|still|ever} announced the results? — No, not {yet|still|already|just}. # “not yet” = short negative answer.",
+      "Have they {yet|still|ever} announced the results? — No, not yet. # “not yet” = short negative answer.",
       "!Hasn’t she arrived {yet|still|already|just}? She’s usually so punctual. # Negative question + yet = surprise.",
       "!You’re {surely not still|not surely yet|surely already not|yet surely not} wearing that old coat? # still = continuing; expresses surprise.",
       "!I’ve {only just|just only|yet just|still just} got home — give me a minute. # only just = a very short time ago.",

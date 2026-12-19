@@ -181,7 +181,7 @@ export default extra({
       "Our flight {lands|is land|will lands|land} in Lisbon at 14.30. # Timetable.",
       "The new term {begins|is begin|will begins|begin} on 5 September. # Official calendar.",
       "When {does the next bus leave|is the next bus leave|will the next bus leaves|the next bus leaves} for the airport? # Timetable question.",
-      "The conference {starts|start|will starts|is start} on Monday and {finishes|finish|will finishes|is finish} on Wednesday. # Programme.",
+      "The conference {starts|start|will starts|is start} on Monday and finishes on Wednesday. # Programme.",
       "The shop {doesn't open/does not open|isn't open will|won't opens|don't open} until ten tomorrow. # Schedule (negative).",
       "My yoga class {is|are|will is|be} at 7 p.m. every Tuesday. # Regular schedule.",
       "The concert {begins|is begin|will begins|begin} at eight, so we need to leave at seven. # Programme.",

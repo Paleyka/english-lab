@@ -13,7 +13,7 @@ export default extra({
       "The meeting {may be|may is|may being|may to be} cancelled because the manager is ill. # Possibility.",
       "I {may not/might not|mayn't to|not may|may not to} have time to finish it today. # Negative possibility.",
       "Be careful — you {could fall|could falls|could to fall|could falling}! # Danger/possibility.",
-      "She {might be|might is|might being|might to be} at work, or she {might be|might is|might being|might to be} at home. I don’t know. # Two possibilities.",
+      "She {might be|might is|might being|might to be} at work, or she might be at home. I don’t know. # Two possibilities.",
       "It’s cloudy. It {may snow|may snows|may to snow|mays snow} tonight. # Possibility.",
       "I {might go|might going|might to go|might goes} to the gym later — I haven’t decided. # Undecided plan.",
       "This {could be|could is|could to be|could being} the best decision you’ve ever made. # Possibility.",
