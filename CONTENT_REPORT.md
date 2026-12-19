@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:27:18.471Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:29:08.724Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:27:18.47
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 3,282 | ❌ 6,718 |
-| Grammar questions — playable variants | 10,000 | 15,102 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 3,464 | ❌ 6,536 |
+| Grammar questions — playable variants | 10,000 | 16,038 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 31 | ❌ 119 |
+| Interactive texts | 150 | 35 | ❌ 115 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,20 +30,20 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:27:18.47
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 14328 |
-| fill_gap | 10123 |
-| correct_incorrect | 3197 |
-| find_mistake | 3123 |
+| multiple_choice | 14474 |
+| fill_gap | 10269 |
+| correct_incorrect | 3367 |
+| find_mistake | 3293 |
 | flashcard | 3096 |
-| click_option | 2652 |
-| drag_drop | 2546 |
+| click_option | 2798 |
+| drag_drop | 2692 |
 | matching | 841 |
-| transformation | 217 |
+| transformation | 225 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
+| interactive_text | 35 |
 | odd_one_out | 32 |
-| interactive_text | 31 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
 | dialogue | 9 |
@@ -82,10 +82,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Future Forms | Be Going to | B1 | 61 | 301 | 0 |
 | Future Forms | Present Continuous for Future Arrangements | B1 | 59 | 293 | 1 |
 | Future Forms | Present Simple for Timetables | B1 | 56 | 285 | 4 |
-| Future Forms | Future Continuous | B1+ | 14 | 62 | 46 |
-| Future Forms | Future Perfect | B2 | 13 | 56 | 47 |
-| Future Forms | Future Perfect Continuous | B2+ | 9 | 42 | 51 |
-| Future Forms | Future Time Clauses | B1+ | 16 | 70 | 44 |
+| Future Forms | Future Continuous | B1+ | 60 | 299 | 0 |
+| Future Forms | Future Perfect | B2 | 56 | 275 | 4 |
+| Future Forms | Future Perfect Continuous | B2+ | 56 | 285 | 4 |
+| Future Forms | Future Time Clauses | B1+ | 62 | 307 | 0 |
 | Future Forms | Predictions and Intentions | B1+ | 16 | 65 | 44 |
 | Future Forms | Future in the Past | B2+ | 12 | 55 | 48 |
 | Future Forms | Mixed Future Forms | B1+ | 12 | 57 | 48 |
