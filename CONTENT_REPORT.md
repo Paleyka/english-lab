@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:21:17.930Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:23:02.443Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:21:17.93
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 9,238 | ❌ 762 |
-| Grammar questions — playable variants | 10,000 | 44,571 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 9,430 | ❌ 570 |
+| Grammar questions — playable variants | 10,000 | 45,507 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 149 | ❌ 1 |
+| Interactive texts | 150 | 153 | ✅ 0 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:21:17.93
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 18889 |
-| fill_gap | 14684 |
-| correct_incorrect | 8466 |
-| find_mistake | 8392 |
-| click_option | 7213 |
-| drag_drop | 7107 |
+| multiple_choice | 19033 |
+| fill_gap | 14828 |
+| correct_incorrect | 8634 |
+| find_mistake | 8560 |
+| click_option | 7357 |
+| drag_drop | 7251 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 453 |
-| sentence_builder | 391 |
-| interactive_text | 149 |
+| transformation | 461 |
+| sentence_builder | 403 |
+| interactive_text | 153 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -200,10 +200,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Linking Words and Complex Sentences | Therefore and As a Result | B1+ | 57 | 275 | 3 |
 | Linking Words and Complex Sentences | Whereas and While | B2 | 56 | 269 | 4 |
 | Linking Words and Complex Sentences | Addition and Contrast | B1+ | 58 | 281 | 2 |
-| Linking Words and Complex Sentences | Cause and Effect | B2 | 9 | 41 | 51 |
-| Linking Words and Complex Sentences | Purpose and Result | B2 | 9 | 41 | 51 |
-| Linking Words and Complex Sentences | Concession | B2+ | 11 | 48 | 49 |
-| Linking Words and Complex Sentences | Mixed Linking Words | B2 | 9 | 36 | 51 |
+| Linking Words and Complex Sentences | Cause and Effect | B2 | 57 | 275 | 3 |
+| Linking Words and Complex Sentences | Purpose and Result | B2 | 57 | 275 | 3 |
+| Linking Words and Complex Sentences | Concession | B2+ | 59 | 282 | 1 |
+| Linking Words and Complex Sentences | Mixed Linking Words | B2 | 57 | 270 | 3 |
 | Questions and Sentence Structure | Direct Questions | B1 | 14 | 57 | 46 |
 | Questions and Sentence Structure | Indirect Questions | B1+ | 12 | 50 | 48 |
 | Questions and Sentence Structure | Subject and Object Questions | B1+ | 11 | 48 | 49 |
