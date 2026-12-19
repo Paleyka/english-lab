@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:55:57.119Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:58:29.399Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:55:57.11
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 6,425 | ❌ 3,575 |
-| Grammar questions — playable variants | 10,000 | 30,555 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 6,695 | ❌ 3,305 |
+| Grammar questions — playable variants | 10,000 | 31,905 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 96 | ❌ 54 |
+| Interactive texts | 150 | 101 | ❌ 49 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,18 +30,18 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:55:57.11
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 16712 |
-| fill_gap | 12507 |
-| correct_incorrect | 5971 |
-| find_mistake | 5897 |
-| click_option | 5036 |
-| drag_drop | 4930 |
+| multiple_choice | 16922 |
+| fill_gap | 12717 |
+| correct_incorrect | 6211 |
+| find_mistake | 6137 |
+| click_option | 5246 |
+| drag_drop | 5140 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 347 |
-| sentence_builder | 232 |
+| transformation | 357 |
+| sentence_builder | 247 |
 | context_detective | 106 |
-| interactive_text | 96 |
+| interactive_text | 101 |
 | sorting | 87 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
@@ -147,11 +147,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Gerunds and Infinitives | Infinitive of Purpose | B1 | 64 | 308 | 0 |
 | Gerunds and Infinitives | Perfect Infinitives | B2+ | 61 | 299 | 0 |
 | Gerunds and Infinitives | Mixed Gerunds and Infinitives | B1+ | 66 | 319 | 0 |
-| Articles and Determiners | A, An, The | B1 | 15 | 69 | 45 |
-| Articles and Determiners | Zero Article | B1 | 13 | 62 | 47 |
-| Articles and Determiners | Articles with Geographical Names | B1+ | 13 | 61 | 47 |
-| Articles and Determiners | General and Specific Meaning | B1+ | 11 | 54 | 49 |
-| Articles and Determiners | Countable and Uncountable Nouns | B1 | 14 | 63 | 46 |
+| Articles and Determiners | A, An, The | B1 | 69 | 339 | 0 |
+| Articles and Determiners | Zero Article | B1 | 67 | 332 | 0 |
+| Articles and Determiners | Articles with Geographical Names | B1+ | 67 | 331 | 0 |
+| Articles and Determiners | General and Specific Meaning | B1+ | 65 | 324 | 0 |
+| Articles and Determiners | Countable and Uncountable Nouns | B1 | 68 | 333 | 0 |
 | Articles and Determiners | Some and Any | B1 | 11 | 54 | 49 |
 | Articles and Determiners | Much, Many and A Lot of | B1 | 12 | 56 | 48 |
 | Articles and Determiners | Few, A Few, Little, A Little | B1+ | 12 | 55 | 48 |
