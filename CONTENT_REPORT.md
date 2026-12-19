@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:36:08.678Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:37:16.279Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:36:08.67
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 4,181 | ❌ 5,819 |
-| Grammar questions — playable variants | 10,000 | 19,521 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 4,273 | ❌ 5,727 |
+| Grammar questions — playable variants | 10,000 | 19,965 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 51 | ❌ 99 |
+| Interactive texts | 150 | 53 | ❌ 97 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:36:08.67
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 15008 |
-| fill_gap | 10803 |
-| correct_incorrect | 3997 |
-| find_mistake | 3923 |
-| click_option | 3332 |
-| drag_drop | 3226 |
+| multiple_choice | 15076 |
+| fill_gap | 10871 |
+| correct_incorrect | 4077 |
+| find_mistake | 4003 |
+| click_option | 3400 |
+| drag_drop | 3294 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 257 |
+| transformation | 261 |
 | context_detective | 106 |
-| sentence_builder | 97 |
+| sentence_builder | 103 |
 | sorting | 87 |
-| interactive_text | 51 |
+| interactive_text | 53 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -102,8 +102,8 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Modal Verbs | Could Have Done | B2 | 58 | 272 | 2 |
 | Modal Verbs | Must Have Done | B2 | 56 | 265 | 4 |
 | Modal Verbs | Needn't Have Done | B2 | 56 | 260 | 4 |
-| Modal Verbs | Past Modals | B2 | 13 | 60 | 47 |
-| Modal Verbs | Mixed Modal Verbs | B1+ | 12 | 59 | 48 |
+| Modal Verbs | Past Modals | B2 | 58 | 276 | 2 |
+| Modal Verbs | Mixed Modal Verbs | B1+ | 59 | 287 | 1 |
 | Conditionals and Unreal Situations | Zero Conditional | B1 | 12 | 54 | 48 |
 | Conditionals and Unreal Situations | First Conditional | B1 | 15 | 63 | 45 |
 | Conditionals and Unreal Situations | Second Conditional | B1 | 18 | 72 | 42 |
