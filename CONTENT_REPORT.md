@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:19:59.218Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:22:04.899Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -16,27 +16,28 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:19:59.21
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 19,634 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 2,379 | ❌ 621 |
-| Phrasal verbs | 300 | 60 | ❌ 240 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 20,443 | ✅ 0 |
+| Lexical units (all collections, unique per topic) | 3,000 | 2,499 | ❌ 501 |
+| Distinct words and expressions overall | 3,000 | 2,233 | ❌ 767 |
+| Phrasal verbs | 300 | 178 | ❌ 122 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 763 | ✅ 0 |
+| Discussion questions | 500 | 775 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 11657 |
-| fill_gap | 7791 |
-| flashcard | 2379 |
-| correct_incorrect | 2138 |
-| find_mistake | 2070 |
-| click_option | 1755 |
-| drag_drop | 1649 |
-| matching | 698 |
+| multiple_choice | 12078 |
+| fill_gap | 8043 |
+| flashcard | 2499 |
+| correct_incorrect | 2150 |
+| find_mistake | 2082 |
+| click_option | 1767 |
+| drag_drop | 1661 |
+| matching | 726 |
 | transformation | 165 |
 | context_detective | 106 |
 | sorting | 87 |
@@ -323,6 +324,10 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Phrasal Verbs | Phrasal Verbs: Work and Study | phrasal | 20 | 171 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Everyday Life | phrasal | 20 | 180 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: People and Relationships | phrasal | 20 | 177 | 5 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Travel and Transport | phrasal | 30 | 203 | 0 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Money and Shopping | phrasal | 30 | 197 | 0 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Communication | phrasal | 30 | 207 | 0 | 0 |
+| Phrasal Verbs | Phrasal Verbs: Problems and Solutions | phrasal | 30 | 202 | 0 | 0 |
 | Collocations | Collocations: make, do, take, have, get | collocations | 20 | 175 | 5 | 0 |
 | Collocations | Collocations: Business and Work | collocations | 20 | 176 | 5 | 0 |
 | Commonly Confused Words | Commonly Confused Words | confused | 24 | 251 | 1 | 0 |

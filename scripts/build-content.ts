@@ -203,7 +203,8 @@ async function main() {
 function writeReport(index: ContentIndex, allQ: Question[], words: Word[], byType: Record<string, number>, issues: Issue[]) {
   const t = index.totals;
   const kinds = (k: string) => index.vocabulary.flatMap((g) => g.topics).filter((x) => x.kind === k);
-  const wordsOf = (k: string) => kinds(k).reduce((n, x) => n + (x.counts.words || 0), 0);
+  // unique entries (the same phrasal verb in two topics counts once)
+  const wordsOf = (k: string) => new Set(words.filter((w) => kinds(k).some((t) => t.id === w.topicId)).map((w) => w.word.toLowerCase())).size;
   const typesUsed = Object.keys(byType).length + 1; // + timed challenge mode
   const row = (name: string, target: number, actual: number) => `| ${name} | ${target.toLocaleString('en')} | ${actual.toLocaleString('en')} | ${actual >= target ? '✅ 0' : `❌ ${(target - actual).toLocaleString('en')}`} |`;
   const lines: string[] = [];
@@ -218,7 +219,8 @@ function writeReport(index: ContentIndex, allQ: Question[], words: Word[], byTyp
   lines.push(row('Grammar questions — authored items', 10000, t.grammarItems));
   lines.push(row('Grammar questions — playable variants', 10000, t.grammarPlayable));
   lines.push(row('Vocabulary questions (per word × mechanic + authored)', 8000, t.vocabItems));
-  lines.push(row('Lexical units (all collections)', 3000, words.length));
+  lines.push(row('Lexical units (all collections, unique per topic)', 3000, words.length));
+  lines.push(row('Distinct words and expressions overall', 3000, new Set(words.map((w) => w.word.toLowerCase())).size));
   lines.push(row('Phrasal verbs', 300, wordsOf('phrasal')));
   lines.push(row('Collocations', 500, wordsOf('collocations')));
   lines.push(row('Interactive texts', 150, t.interactiveTexts));
