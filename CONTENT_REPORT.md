@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:14:12.977Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:15:18.738Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:14:12.97
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 75 | ❌ 15 |
+| Vocabulary topics (thematic) | 90 | 78 | ❌ 12 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 16,901 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 2,004 | ❌ 996 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 17,446 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 2,079 | ❌ 921 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 718 | ✅ 0 |
+| Discussion questions | 500 | 727 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 10360 |
-| fill_gap | 6795 |
-| correct_incorrect | 2108 |
-| find_mistake | 2040 |
-| flashcard | 2004 |
-| click_option | 1725 |
-| drag_drop | 1619 |
-| matching | 613 |
+| multiple_choice | 10617 |
+| fill_gap | 6996 |
+| correct_incorrect | 2114 |
+| flashcard | 2079 |
+| find_mistake | 2046 |
+| click_option | 1731 |
+| drag_drop | 1625 |
+| matching | 630 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 77 |
+| sorting | 78 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -305,6 +305,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Culture and Media | Music | topic | 25 | 205 | 0 | 0 |
 | Culture and Media | Literature, Art and Design | topic | 25 | 218 | 0 | 0 |
 | Culture and Media | News, Journalism and Media Influence | topic | 25 | 209 | 0 | 0 |
+| Culture and Media | Theatre and Performing Arts | topic | 25 | 184 | 0 | 0 |
+| Culture and Media | Photography and Architecture | topic | 25 | 179 | 0 | 0 |
+| Culture and Media | Fashion Industry and Celebrity Culture | topic | 25 | 182 | 0 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Work and Study | phrasal | 20 | 171 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Everyday Life | phrasal | 20 | 180 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: People and Relationships | phrasal | 20 | 177 | 5 | 0 |
