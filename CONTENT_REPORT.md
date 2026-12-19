@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:20:03.886Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:22:51.685Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:20:03.88
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 2,694 | ❌ 7,306 |
-| Grammar questions — playable variants | 10,000 | 12,120 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 2,856 | ❌ 7,144 |
+| Grammar questions — playable variants | 10,000 | 12,936 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 17 | ❌ 133 |
+| Interactive texts | 150 | 21 | ❌ 129 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,21 +30,21 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:20:03.88
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 13866 |
-| fill_gap | 9661 |
+| multiple_choice | 13992 |
+| fill_gap | 9787 |
 | flashcard | 3096 |
-| correct_incorrect | 2651 |
-| find_mistake | 2577 |
-| click_option | 2190 |
-| drag_drop | 2084 |
+| correct_incorrect | 2801 |
+| find_mistake | 2727 |
+| click_option | 2316 |
+| drag_drop | 2210 |
 | matching | 841 |
-| transformation | 189 |
+| transformation | 197 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
-| interactive_text | 17 |
+| interactive_text | 21 |
 | error_paragraph | 10 |
 | dialogue | 9 |
 | multi_select | 5 |
@@ -68,10 +68,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Present Tenses | For and Since | B1 | 63 | 312 | 0 |
 | Present Tenses | Been vs Gone | B1 | 57 | 287 | 3 |
 | Present Tenses | Mixed Present Tenses | B1+ | 56 | 287 | 4 |
-| Past Tenses | Past Simple | B1 | 22 | 92 | 38 |
-| Past Tenses | Past Continuous | B1 | 20 | 84 | 40 |
-| Past Tenses | Past Simple vs Past Continuous | B1 | 18 | 71 | 42 |
-| Past Tenses | Past Perfect | B1+ | 19 | 78 | 41 |
+| Past Tenses | Past Simple | B1 | 63 | 299 | 0 |
+| Past Tenses | Past Continuous | B1 | 61 | 291 | 0 |
+| Past Tenses | Past Simple vs Past Continuous | B1 | 58 | 272 | 2 |
+| Past Tenses | Past Perfect | B1+ | 59 | 279 | 1 |
 | Past Tenses | Past Perfect Continuous | B2 | 16 | 70 | 44 |
 | Past Tenses | Narrative Tenses | B1+ | 15 | 68 | 45 |
 | Past Tenses | Used to | B1 | 18 | 72 | 42 |
