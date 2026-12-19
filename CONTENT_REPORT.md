@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:25:47.473Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:27:10.025Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -16,34 +16,34 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:25:47.47
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 21,913 | ✅ 0 |
-| Lexical units (all collections, unique per topic) | 3,000 | 2,744 | ❌ 256 |
-| Distinct words and expressions overall | 3,000 | 2,449 | ❌ 551 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 22,532 | ✅ 0 |
+| Lexical units (all collections, unique per topic) | 3,000 | 2,861 | ❌ 139 |
+| Distinct words and expressions overall | 3,000 | 2,555 | ❌ 445 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
-| Collocations | 500 | 157 | ❌ 343 |
+| Collocations | 500 | 274 | ❌ 226 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 796 | ✅ 0 |
+| Discussion questions | 500 | 805 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 12757 |
-| fill_gap | 8551 |
-| flashcard | 2744 |
-| correct_incorrect | 2169 |
-| find_mistake | 2100 |
-| click_option | 1785 |
-| drag_drop | 1679 |
-| matching | 775 |
+| multiple_choice | 12997 |
+| fill_gap | 8791 |
+| flashcard | 2861 |
+| correct_incorrect | 2176 |
+| find_mistake | 2106 |
+| click_option | 1791 |
+| drag_drop | 1685 |
+| matching | 796 |
 | transformation | 165 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
-| odd_one_out | 10 |
+| odd_one_out | 16 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
 | dialogue | 9 |
@@ -337,6 +337,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Collocations | Collocations with MAKE | collocations | 39 | 206 | 0 | 0 |
 | Collocations | Collocations with DO and HAVE | collocations | 39 | 207 | 0 | 0 |
 | Collocations | Collocations with TAKE, GIVE and PAY | collocations | 39 | 206 | 0 | 0 |
+| Collocations | Collocations with GET, KEEP, BREAK and CATCH | collocations | 39 | 206 | 0 | 0 |
+| Collocations | Adjective + Noun Collocations | collocations | 39 | 207 | 0 | 0 |
+| Collocations | Collocations: Money and Finance | collocations | 39 | 206 | 0 | 0 |
 | Commonly Confused Words | Commonly Confused Words | confused | 24 | 251 | 1 | 0 |
 | Word Formation | Prefixes, Suffixes and Word Families | formation | 20 | 229 | 5 | 0 |
 | Idioms and Functional English | Everyday and Business Idioms | idioms | 20 | 132 | 5 | 0 |
