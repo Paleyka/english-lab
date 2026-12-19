@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:12:13.661Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:13:23.529Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:12:13.66
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 70 | ❌ 20 |
+| Vocabulary topics (thematic) | 90 | 73 | ❌ 17 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 15,989 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,879 | ❌ 1,121 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 16,540 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,954 | ❌ 1,046 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 703 | ✅ 0 |
+| Discussion questions | 500 | 712 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 9927 |
-| fill_gap | 6462 |
-| correct_incorrect | 2098 |
-| find_mistake | 2030 |
-| flashcard | 1879 |
-| click_option | 1715 |
-| drag_drop | 1609 |
-| matching | 585 |
+| multiple_choice | 10192 |
+| fill_gap | 6658 |
+| correct_incorrect | 2104 |
+| find_mistake | 2036 |
+| flashcard | 1954 |
+| click_option | 1721 |
+| drag_drop | 1615 |
+| matching | 603 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 74 |
+| sorting | 77 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -293,6 +293,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Psychology and Personal Development | Happiness and Wellbeing | topic | 25 | 232 | 0 | 0 |
 | Psychology and Personal Development | Success, Failure and Decision-making | topic | 25 | 211 | 0 | 0 |
 | Psychology and Personal Development | Human Behaviour and Habits | topic | 25 | 209 | 0 | 0 |
+| Psychology and Personal Development | Memory and Learning | topic | 25 | 186 | 0 | 0 |
+| Psychology and Personal Development | Sleep, Energy and Rest | topic | 25 | 177 | 0 | 0 |
+| Psychology and Personal Development | Fears, Phobias and Courage | topic | 25 | 188 | 0 | 0 |
 | Nature and Environment | Climate Change and Sustainability | topic | 20 | 188 | 5 | 0 |
 | Nature and Environment | Wildlife and Landscapes | topic | 25 | 220 | 0 | 0 |
 | Nature and Environment | Energy, Natural Resources and Extreme Weather | topic | 25 | 200 | 0 | 0 |
