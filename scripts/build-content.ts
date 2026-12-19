@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { ContentIndex, ExerciseType, GrammarCategory, Question, TestDef, TopicChunk, TopicCounts, VocabGroup, Word } from '../src/types';
-import type { GCat, VGroup } from '../content-src/dsl';
+import type { GCat, GSub, ItemBank, VGroup } from '../content-src/dsl';
 import { compileBank, parseWord, type Ctx } from './compile';
 import { deriveVocab } from './vocab-derive';
 import { validateQuestions, validateWords, type Issue } from './validate';
@@ -42,6 +42,19 @@ function counts(qs: Question[], words?: Word[]): TopicCounts {
 
 async function main() {
   const gcats = await loadDir<GCat>('content-src/grammar');
+  // content-src/grammar-extra/*.ts: { subtopicId: ItemBank } — extra items merged into existing subtopics
+  const extraIssues: Issue[] = [];
+  const subsById = new Map(gcats.flatMap((c) => c.subs.map((s) => [s.id, s] as const)));
+  for (const extra of await loadDir<Record<string, ItemBank>>('content-src/grammar-extra')) {
+    for (const [id, bank] of Object.entries(extra)) {
+      const sub = subsById.get(id) as (GSub & Record<string, unknown>) | undefined;
+      if (!sub) {
+        extraIssues.push({ level: 'error', id, msg: 'grammar-extra refers to an unknown subtopic' });
+        continue;
+      }
+      for (const [k, v] of Object.entries(bank)) if (Array.isArray(v)) sub[k] = [...((sub[k] as unknown[]) || []), ...v];
+    }
+  }
   // files may extend an existing group (same id): merge their topics
   const vgroups: VGroup[] = [];
   for (const g of await loadDir<VGroup>('content-src/vocab')) {
@@ -54,7 +67,7 @@ async function main() {
 
   const allQ: Question[] = [];
   const allWords: Word[] = [];
-  const issues: Issue[] = [];
+  const issues: Issue[] = [...extraIssues];
   const grammar: GrammarCategory[] = [];
   const vocabulary: VocabGroup[] = [];
   const chunks: TopicChunk[] = [];

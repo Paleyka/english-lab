@@ -95,3 +95,5 @@ export const sub = (s: GSub) => s;
 export const cat = (c: GCat) => c;
 export const vtopic = (t: VTopic) => t;
 export const vgroup = (g: VGroup) => g;
+/** Extra items for existing grammar subtopics (content-src/grammar-extra/*.ts). */
+export const extra = (e: Record<string, ItemBank>) => e;

@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:31:47.269Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:16:23.958Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,8 +14,8 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:31:47.26
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
-| Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
+| Grammar questions — authored items | 10,000 | 2,364 | ❌ 7,636 |
+| Grammar questions — playable variants | 10,000 | 10,447 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
@@ -30,15 +30,15 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:31:47.26
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 13483 |
-| fill_gap | 9278 |
+| multiple_choice | 13607 |
+| fill_gap | 9402 |
 | flashcard | 3096 |
-| correct_incorrect | 2196 |
-| find_mistake | 2122 |
-| click_option | 1807 |
-| drag_drop | 1701 |
+| correct_incorrect | 2344 |
+| find_mistake | 2270 |
+| click_option | 1931 |
+| drag_drop | 1825 |
 | matching | 841 |
-| transformation | 165 |
+| transformation | 173 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
@@ -56,10 +56,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 
 | Category | Subtopic | Level | Authored items | Playable | Missing to 60 authored |
 |---|---|---|---:|---:|---:|
-| Present Tenses | Present Simple | B1 | 25 | 102 | 35 |
-| Present Tenses | Present Continuous | B1 | 23 | 94 | 37 |
-| Present Tenses | Present Simple vs Present Continuous | B1 | 23 | 84 | 37 |
-| Present Tenses | State and Action Verbs | B1+ | 22 | 93 | 38 |
+| Present Tenses | Present Simple | B1 | 65 | 308 | 0 |
+| Present Tenses | Present Continuous | B1 | 61 | 288 | 0 |
+| Present Tenses | Present Simple vs Present Continuous | B1 | 61 | 278 | 0 |
+| Present Tenses | State and Action Verbs | B1+ | 62 | 299 | 0 |
 | Present Tenses | Present Perfect | B1 | 26 | 102 | 34 |
 | Present Tenses | Present Perfect Continuous | B1+ | 21 | 86 | 39 |
 | Present Tenses | Present Perfect vs Past Simple | B1 | 24 | 95 | 36 |
