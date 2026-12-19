@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:24:08.313Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:25:25.186Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:24:08.31
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 2,978 | ❌ 7,022 |
-| Grammar questions — playable variants | 10,000 | 13,551 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 3,101 | ❌ 6,899 |
+| Grammar questions — playable variants | 10,000 | 14,172 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 24 | ❌ 126 |
+| Interactive texts | 150 | 27 | ❌ 123 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,20 +30,20 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:24:08.31
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 14087 |
-| fill_gap | 9882 |
+| multiple_choice | 14183 |
+| fill_gap | 9978 |
 | flashcard | 3096 |
-| correct_incorrect | 2914 |
-| find_mistake | 2840 |
-| click_option | 2411 |
-| drag_drop | 2305 |
+| correct_incorrect | 3028 |
+| find_mistake | 2954 |
+| click_option | 2507 |
+| drag_drop | 2401 |
 | matching | 841 |
-| transformation | 203 |
+| transformation | 209 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
 | odd_one_out | 32 |
-| interactive_text | 24 |
+| interactive_text | 27 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
 | dialogue | 9 |
@@ -75,9 +75,9 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Past Tenses | Past Perfect Continuous | B2 | 58 | 283 | 2 |
 | Past Tenses | Narrative Tenses | B1+ | 55 | 269 | 5 |
 | Past Tenses | Used to | B1 | 58 | 273 | 2 |
-| Past Tenses | Would for Past Habits | B2 | 13 | 61 | 47 |
-| Past Tenses | Used to vs Be Used to vs Get Used to | B2 | 17 | 71 | 43 |
-| Past Tenses | Mixed Past Tenses | B1+ | 14 | 61 | 46 |
+| Past Tenses | Would for Past Habits | B2 | 55 | 274 | 5 |
+| Past Tenses | Used to vs Be Used to vs Get Used to | B2 | 57 | 272 | 3 |
+| Past Tenses | Mixed Past Tenses | B1+ | 55 | 268 | 5 |
 | Future Forms | Will | B1 | 18 | 77 | 42 |
 | Future Forms | Be Going to | B1 | 16 | 70 | 44 |
 | Future Forms | Present Continuous for Future Arrangements | B1 | 14 | 62 | 46 |
