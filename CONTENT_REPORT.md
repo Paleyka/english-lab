@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:51:52.907Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:53:43.894Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:51:52.90
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 5,905 | ❌ 4,095 |
-| Grammar questions — playable variants | 10,000 | 27,975 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 6,165 | ❌ 3,835 |
+| Grammar questions — playable variants | 10,000 | 29,265 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 86 | ❌ 64 |
+| Interactive texts | 150 | 91 | ❌ 59 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:51:52.90
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 16312 |
-| fill_gap | 12107 |
-| correct_incorrect | 5511 |
-| find_mistake | 5437 |
-| click_option | 4636 |
-| drag_drop | 4530 |
+| multiple_choice | 16512 |
+| fill_gap | 12307 |
+| correct_incorrect | 5741 |
+| find_mistake | 5667 |
+| click_option | 4836 |
+| drag_drop | 4730 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 327 |
-| sentence_builder | 202 |
+| transformation | 337 |
+| sentence_builder | 217 |
 | context_detective | 106 |
+| interactive_text | 91 |
 | sorting | 87 |
-| interactive_text | 86 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -137,11 +137,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Reported Speech | Changes in Time Expressions | B1+ | 62 | 306 | 0 |
 | Reported Speech | Say vs Tell | B1 | 65 | 315 | 0 |
 | Reported Speech | Mixed Reported Speech | B2 | 63 | 306 | 0 |
-| Gerunds and Infinitives | Verb + Gerund | B1 | 18 | 77 | 42 |
-| Gerunds and Infinitives | Verb + Infinitive | B1 | 16 | 70 | 44 |
-| Gerunds and Infinitives | Verb + Object + Infinitive | B1+ | 12 | 55 | 48 |
-| Gerunds and Infinitives | Bare Infinitive | B1+ | 13 | 57 | 47 |
-| Gerunds and Infinitives | Gerund after Prepositions | B1+ | 16 | 70 | 44 |
+| Gerunds and Infinitives | Verb + Gerund | B1 | 70 | 335 | 0 |
+| Gerunds and Infinitives | Verb + Infinitive | B1 | 68 | 328 | 0 |
+| Gerunds and Infinitives | Verb + Object + Infinitive | B1+ | 64 | 313 | 0 |
+| Gerunds and Infinitives | Bare Infinitive | B1+ | 65 | 315 | 0 |
+| Gerunds and Infinitives | Gerund after Prepositions | B1+ | 68 | 328 | 0 |
 | Gerunds and Infinitives | Stop, Remember, Forget, Try, Regret | B2 | 17 | 70 | 43 |
 | Gerunds and Infinitives | Make, Let and Help | B1+ | 13 | 56 | 47 |
 | Gerunds and Infinitives | Infinitive of Purpose | B1 | 12 | 50 | 48 |
