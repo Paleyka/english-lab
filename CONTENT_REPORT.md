@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:29:12.224Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:31:21.646Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:29:12.22
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 10,087 | ✅ 0 |
-| Grammar questions — playable variants | 10,000 | 48,639 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 10,297 | ✅ 0 |
+| Grammar questions — playable variants | 10,000 | 49,629 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 168 | ✅ 0 |
+| Interactive texts | 150 | 173 | ✅ 0 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:29:12.22
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 19510 |
-| fill_gap | 15305 |
-| correct_incorrect | 9201 |
-| find_mistake | 9127 |
-| click_option | 7834 |
-| drag_drop | 7728 |
+| multiple_choice | 19660 |
+| fill_gap | 15455 |
+| correct_incorrect | 9381 |
+| find_mistake | 9307 |
+| click_option | 7984 |
+| drag_drop | 7878 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 491 |
-| sentence_builder | 448 |
-| interactive_text | 168 |
+| transformation | 501 |
+| sentence_builder | 463 |
+| interactive_text | 173 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -219,11 +219,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Advanced Grammar | Participle Clauses | B2+ | 58 | 276 | 2 |
 | Advanced Grammar | Emphasis | B2+ | 57 | 276 | 3 |
 | Advanced Grammar | Substitution and Ellipsis | B2+ | 57 | 280 | 3 |
-| Advanced Grammar | Hedging | B2+ | 11 | 49 | 49 |
-| Advanced Grammar | Advanced Comparison | B2+ | 9 | 41 | 51 |
-| Advanced Grammar | Advanced Conditionals | B2+ | 11 | 48 | 49 |
-| Advanced Grammar | Formal and Informal Structures | B2 | 9 | 45 | 51 |
-| Advanced Grammar | Common Grammatical Mistakes | B2 | 13 | 56 | 47 |
+| Advanced Grammar | Hedging | B2+ | 53 | 247 | 7 |
+| Advanced Grammar | Advanced Comparison | B2+ | 51 | 239 | 9 |
+| Advanced Grammar | Advanced Conditionals | B2+ | 53 | 246 | 7 |
+| Advanced Grammar | Formal and Informal Structures | B2 | 51 | 243 | 9 |
+| Advanced Grammar | Common Grammatical Mistakes | B2 | 55 | 254 | 5 |
 
 ## Vocabulary by topic
 
