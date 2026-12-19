@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:29:39.435Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:30:54.215Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -16,33 +16,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:29:39.43
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,210 | ✅ 0 |
-| Lexical units (all collections, unique per topic) | 3,000 | 2,988 | ❌ 12 |
-| Distinct words and expressions overall | 3,000 | 2,657 | ❌ 343 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,629 | ✅ 0 |
+| Lexical units (all collections, unique per topic) | 3,000 | 3,066 | ✅ 0 |
+| Distinct words and expressions overall | 3,000 | 2,719 | ❌ 281 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
-| Collocations | 500 | 401 | ❌ 99 |
+| Collocations | 500 | 479 | ❌ 21 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 817 | ✅ 0 |
+| Discussion questions | 500 | 826 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 13259 |
-| fill_gap | 9054 |
-| flashcard | 2988 |
-| correct_incorrect | 2186 |
-| find_mistake | 2114 |
-| click_option | 1799 |
-| drag_drop | 1693 |
-| matching | 820 |
+| multiple_choice | 13421 |
+| fill_gap | 9216 |
+| flashcard | 3066 |
+| correct_incorrect | 2194 |
+| find_mistake | 2120 |
+| click_option | 1805 |
+| drag_drop | 1699 |
+| matching | 835 |
 | transformation | 165 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
-| odd_one_out | 24 |
+| odd_one_out | 30 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
@@ -343,7 +343,10 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Collocations | Collocations: Communication and Relationships | collocations | 33 | 176 | 0 | 0 |
 | Collocations | Collocations: Time and Daily Life | collocations | 32 | 171 | 0 | 0 |
 | Collocations | Collocations: Environment and Society | collocations | 32 | 171 | 0 | 0 |
-| Collocations | Collocations: Study and Research | collocations | 30 | 160 | 0 | 0 |
+| Collocations | Collocations: Study and Research | collocations | 30 | 161 | 0 | 0 |
+| Collocations | Collocations: Health and Emotions | collocations | 26 | 139 | 0 | 0 |
+| Collocations | Collocations: Travel and Leisure | collocations | 26 | 140 | 0 | 0 |
+| Collocations | Collocations: Work and Careers | collocations | 26 | 139 | 0 | 0 |
 | Commonly Confused Words | Commonly Confused Words | confused | 24 | 251 | 1 | 0 |
 | Word Formation | Prefixes, Suffixes and Word Families | formation | 20 | 229 | 5 | 0 |
 | Idioms and Functional English | Everyday and Business Idioms | idioms | 20 | 132 | 5 | 0 |
@@ -407,5 +410,4 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 ## Validation
 
 - Errors: **0**
-- Warnings: **1**
-  - v-coll-time-daily__oversleep: missing IPA
+- Warnings: **0**

@@ -74,7 +74,7 @@ export default vgroup({
         'full-time job|collocation|B1+||work for the whole working week|работа на полный день|She has a *full-time job*.|Looking after kids is a *full-time job*.||||n|',
         'rush hour|collocation|B1+||busy time when people travel to work|час пик|Avoid driving in *rush hour*.|The trains are packed at *rush hour*.||||n|',
         'set the alarm|collocation|B1||to make an alarm ring at a time|завести будильник|I *set the alarm* for six.|Did you *set the alarm*?||||n|',
-        'oversleep|collocation|B1+||to sleep longer than intended|проспать|I *overslept* and missed the bus.|Don’t *oversleep* tomorrow.||||n|',
+        'oversleep|verb|B1+|/ˌəʊvəˈsliːp/|to sleep longer than intended|проспать|I *overslept* and missed the bus.|Don’t *oversleep* tomorrow.||||n|',
         'go to bed early|collocation|B1||to sleep early in the evening|рано ложиться спать|I *go to bed early* on weekdays.|You should *go to bed early*.||||n|',
         'have a lie-in|collocation|B2||(BrE) to stay in bed late in the morning|поваляться в постели|I *had a lie-in* on Sunday.|Let’s *have a lie-in* tomorrow.||||i|',
         'make the bed|collocation|B1||to arrange the sheets neatly|заправить кровать|*Make the bed* before you go.|He never *makes the bed*.||||n|',
@@ -146,7 +146,7 @@ export default vgroup({
       blurb: 'Exams, degrees, essays and research.',
       discuss: ['How do you prepare for an important exam?', 'Would you like to do a master’s degree?', 'What makes a good piece of research?'],
       words: [
-        'pass an exam|collocation|B1||to succeed in an exam|сдать экзамен|She *passed* all her *exams*.|I hope I *pass the exam*.||||n|✗ pass = take? No: take an exam = sit it; pass = succeed',
+        'pass an exam|collocation|B1||to succeed in an exam|сдать экзамен|She *passed* all her *exams*.|I hope I *pass the exam*.||||n|✗ pass an exam (= sit it) → ✓ take an exam; pass = succeed',
         'fail an exam|collocation|B1||to not succeed in an exam|провалить экзамен|He *failed the exam* twice.|Don’t worry if you *fail an exam*.||||n|',
         'sit an exam|collocation|B2||(BrE) to take an exam|сдавать экзамен|I *sit my exams* in June.|How many students *sat the exam*?||||f|',
         'revise for an exam|collocation|B1+||(BrE) to study again before an exam|готовиться к экзамену|I’m *revising for* my *exams*.|Start *revising for the exam* early.||||n|',
