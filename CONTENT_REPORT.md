@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:00:11.985Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:29.367Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,34 +13,34 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:00:11.98
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 41 | ❌ 49 |
+| Vocabulary topics (thematic) | 90 | 49 | ❌ 41 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 10,271 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,154 | ❌ 1,846 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 11,974 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,354 | ❌ 1,646 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 616 | ✅ 0 |
+| Discussion questions | 500 | 640 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 7064 |
-| fill_gap | 4489 |
-| correct_incorrect | 2038 |
-| find_mistake | 1972 |
-| click_option | 1657 |
-| drag_drop | 1551 |
-| flashcard | 1154 |
-| matching | 393 |
+| multiple_choice | 7957 |
+| fill_gap | 5046 |
+| correct_incorrect | 2055 |
+| find_mistake | 1988 |
+| click_option | 1673 |
+| drag_drop | 1567 |
+| flashcard | 1354 |
+| matching | 453 |
 | transformation | 165 |
 | context_detective | 106 |
+| sorting | 61 |
 | sentence_builder | 58 |
-| sorting | 53 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
@@ -269,8 +269,16 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Technology and Science | Innovation, Science and Space | topic | 25 | 226 | 0 | 0 |
 | Technology and Science | Automation and the Future of Work | topic | 25 | 207 | 0 | 0 |
 | Psychology and Personal Development | Motivation, Stress and Personal Growth | topic | 20 | 188 | 5 | 0 |
+| Psychology and Personal Development | Happiness and Wellbeing | topic | 25 | 232 | 0 | 0 |
+| Psychology and Personal Development | Success, Failure and Decision-making | topic | 25 | 211 | 0 | 0 |
+| Psychology and Personal Development | Human Behaviour and Habits | topic | 25 | 209 | 0 | 0 |
 | Nature and Environment | Climate Change and Sustainability | topic | 20 | 188 | 5 | 0 |
+| Nature and Environment | Wildlife and Landscapes | topic | 25 | 220 | 0 | 0 |
+| Nature and Environment | Energy, Natural Resources and Extreme Weather | topic | 25 | 200 | 0 | 0 |
 | Culture and Media | Films, Series and the News | topic | 20 | 183 | 5 | 0 |
+| Culture and Media | Music | topic | 25 | 204 | 0 | 0 |
+| Culture and Media | Literature, Art and Design | topic | 25 | 218 | 0 | 0 |
+| Culture and Media | News, Journalism and Media Influence | topic | 25 | 209 | 0 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Work and Study | phrasal | 20 | 171 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Everyday Life | phrasal | 20 | 180 | 5 | 0 |
 | Phrasal Verbs | Phrasal Verbs: People and Relationships | phrasal | 20 | 177 | 5 | 0 |
@@ -338,5 +346,5 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 
 ## Validation
 
-- Errors: **0**
+- Errors: **1**
 - Warnings: **0**
