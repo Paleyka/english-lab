@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:02:58.867Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:05:15.945Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:02:58.86
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 7,180 | ❌ 2,820 |
-| Grammar questions — playable variants | 10,000 | 34,329 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 7,450 | ❌ 2,550 |
+| Grammar questions — playable variants | 10,000 | 35,679 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 110 | ❌ 40 |
+| Interactive texts | 150 | 115 | ❌ 35 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:02:58.86
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 17299 |
-| fill_gap | 13094 |
-| correct_incorrect | 6642 |
-| find_mistake | 6568 |
-| click_option | 5623 |
-| drag_drop | 5517 |
+| multiple_choice | 17509 |
+| fill_gap | 13304 |
+| correct_incorrect | 6882 |
+| find_mistake | 6808 |
+| click_option | 5833 |
+| drag_drop | 5727 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 375 |
-| sentence_builder | 274 |
-| interactive_text | 110 |
+| transformation | 385 |
+| sentence_builder | 289 |
+| interactive_text | 115 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -161,11 +161,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Articles and Determiners | Other, Another, Others, The Other | B1+ | 65 | 320 | 0 |
 | Articles and Determiners | So and Such | B1+ | 65 | 318 | 0 |
 | Articles and Determiners | Too and Enough | B1 | 68 | 328 | 0 |
-| Adjectives and Adverbs | Adjectives vs Adverbs | B1 | 16 | 70 | 44 |
-| Adjectives and Adverbs | Position of Adverbs | B1+ | 13 | 56 | 47 |
-| Adjectives and Adverbs | Adverbs of Frequency | B1 | 11 | 49 | 49 |
-| Adjectives and Adverbs | Adverbs of Degree | B1+ | 10 | 48 | 50 |
-| Adjectives and Adverbs | Comparative Adjectives | B1 | 12 | 55 | 48 |
+| Adjectives and Adverbs | Adjectives vs Adverbs | B1 | 70 | 340 | 0 |
+| Adjectives and Adverbs | Position of Adverbs | B1+ | 67 | 326 | 0 |
+| Adjectives and Adverbs | Adverbs of Frequency | B1 | 65 | 319 | 0 |
+| Adjectives and Adverbs | Adverbs of Degree | B1+ | 64 | 318 | 0 |
+| Adjectives and Adverbs | Comparative Adjectives | B1 | 66 | 325 | 0 |
 | Adjectives and Adverbs | Superlative Adjectives | B1 | 12 | 51 | 48 |
 | Adjectives and Adverbs | As … As | B1 | 11 | 48 | 49 |
 | Adjectives and Adverbs | Comparative Structures | B2 | 10 | 47 | 50 |
