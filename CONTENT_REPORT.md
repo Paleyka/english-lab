@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:15:18.738Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:16:30.064Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:15:18.73
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 78 | ❌ 12 |
+| Vocabulary topics (thematic) | 90 | 81 | ❌ 9 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 17,446 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 2,079 | ❌ 921 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 17,997 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 2,154 | ❌ 846 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 727 | ✅ 0 |
+| Discussion questions | 500 | 736 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 10617 |
-| fill_gap | 6996 |
-| correct_incorrect | 2114 |
-| flashcard | 2079 |
-| find_mistake | 2046 |
-| click_option | 1731 |
-| drag_drop | 1625 |
-| matching | 630 |
+| multiple_choice | 10884 |
+| fill_gap | 7192 |
+| flashcard | 2154 |
+| correct_incorrect | 2120 |
+| find_mistake | 2052 |
+| click_option | 1737 |
+| drag_drop | 1631 |
+| matching | 647 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 78 |
+| sorting | 80 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -273,6 +273,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Business and Finance | Entrepreneurship and Start-ups | topic | 25 | 217 | 0 | 0 |
 | Business and Finance | Advertising and Customer Service | topic | 25 | 216 | 0 | 0 |
 | Business and Finance | Management, Strategy and Business Ethics | topic | 25 | 217 | 0 | 0 |
+| Business and Finance | The Economy and Markets | topic | 25 | 181 | 0 | 0 |
+| Business and Finance | Insurance, Contracts and Legal Basics | topic | 25 | 192 | 0 | 0 |
+| Business and Finance | E-commerce and Logistics | topic | 25 | 178 | 0 | 0 |
 | Society and Modern Life | Social Issues and Urban Life | topic | 20 | 186 | 5 | 0 |
 | Society and Modern Life | Education | topic | 25 | 213 | 0 | 0 |
 | Society and Modern Life | Politics, Crime and Justice | topic | 25 | 222 | 0 | 0 |
