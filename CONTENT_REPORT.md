@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:06:49.248Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:08:06.073Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:06:49.24
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 57 | ❌ 33 |
+| Vocabulary topics (thematic) | 90 | 60 | ❌ 30 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 13,550 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,554 | ❌ 1,446 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 14,122 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,629 | ❌ 1,371 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 664 | ✅ 0 |
+| Discussion questions | 500 | 673 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 8748 |
-| fill_gap | 5588 |
-| correct_incorrect | 2072 |
-| find_mistake | 2004 |
-| click_option | 1689 |
-| drag_drop | 1583 |
-| flashcard | 1554 |
-| matching | 506 |
+| multiple_choice | 9030 |
+| fill_gap | 5789 |
+| correct_incorrect | 2078 |
+| find_mistake | 2010 |
+| click_option | 1695 |
+| flashcard | 1629 |
+| drag_drop | 1589 |
+| matching | 524 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 66 |
+| sorting | 68 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -271,6 +271,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Society and Modern Life | Politics, Crime and Justice | topic | 25 | 222 | 0 | 0 |
 | Society and Modern Life | Migration and Cultural Differences | topic | 25 | 212 | 0 | 0 |
 | Society and Modern Life | Globalisation, Consumerism and Living Standards | topic | 25 | 194 | 0 | 0 |
+| Society and Modern Life | Healthcare and Public Services | topic | 25 | 182 | 0 | 0 |
+| Society and Modern Life | Charity, Volunteering and Equality | topic | 25 | 195 | 0 | 0 |
+| Society and Modern Life | Housing and City Planning | topic | 25 | 195 | 0 | 0 |
 | Technology and Science | Artificial Intelligence and Digital Life | topic | 20 | 182 | 5 | 0 |
 | Technology and Science | Social Media and Digital Communication | topic | 25 | 194 | 0 | 0 |
 | Technology and Science | Cybersecurity and Online Privacy | topic | 25 | 209 | 0 | 0 |
