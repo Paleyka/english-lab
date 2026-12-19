@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:08:06.073Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:09:18.614Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:08:06.07
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 60 | ❌ 30 |
+| Vocabulary topics (thematic) | 90 | 63 | ❌ 27 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 14,122 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,629 | ❌ 1,371 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 14,715 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,704 | ❌ 1,296 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 673 | ✅ 0 |
+| Discussion questions | 500 | 682 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 9030 |
-| fill_gap | 5789 |
-| correct_incorrect | 2078 |
-| find_mistake | 2010 |
-| click_option | 1695 |
-| flashcard | 1629 |
-| drag_drop | 1589 |
-| matching | 524 |
+| multiple_choice | 9322 |
+| fill_gap | 5999 |
+| correct_incorrect | 2084 |
+| find_mistake | 2016 |
+| flashcard | 1704 |
+| click_option | 1701 |
+| drag_drop | 1595 |
+| matching | 545 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 68 |
+| sorting | 69 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -250,6 +250,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | People and Relationships | Family and Romantic Relationships | topic | 25 | 209 | 0 | 0 |
 | People and Relationships | Conflict and Communication | topic | 25 | 227 | 0 | 0 |
 | People and Relationships | Social Behaviour, First Impressions and Boundaries | topic | 25 | 217 | 0 | 0 |
+| People and Relationships | Appearance and the Body | topic | 25 | 212 | 0 | 0 |
+| People and Relationships | Ageing and Life Stages | topic | 25 | 180 | 0 | 0 |
+| People and Relationships | Values, Beliefs and Character at Work | topic | 25 | 201 | 0 | 0 |
 | Work and Career | Job Interviews and Recruitment | topic | 20 | 179 | 5 | 0 |
 | Work and Career | Workplace Communication and Remote Work | topic | 20 | 178 | 5 | 0 |
 | Work and Career | Career Development | topic | 25 | 210 | 0 | 0 |
