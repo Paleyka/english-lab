@@ -1,0 +1,45 @@
+import { vgroup } from '../dsl';
+
+// Extra topics that complete the thematic set. They join existing groups by id.
+export default vgroup({
+  id: 'tech',
+  title: 'Technology and Science',
+  blurb: 'AI, social media, privacy, cybersecurity, innovation and the future of work.',
+  topics: [
+    {
+      id: 'v-data-statistics',
+      title: 'Data, Numbers and Statistics',
+      level: 'B2',
+      blurb: 'Describing graphs, trends and figures.',
+      discuss: ['Describe a trend in your country using numbers.', 'Do you trust statistics in the news?', 'How do companies use your data?'],
+      words: [
+        'increase|verb|B1|ɪnˈkriːs|to become larger|увеличиваться|Sales *increased* by 10%.|The population *increased* rapidly.|increase sharply;increase steadily|rise;grow|decrease|n|',
+        'decrease|verb|B1+|dɪˈkriːs|to become smaller|уменьшаться|Unemployment *decreased* last year.|Costs have *decreased* slightly.|decrease sharply|fall;drop|increase|n|',
+        'peak|verb|B2|piːk|to reach the highest point|достигать пика|Sales *peaked* in December.|Prices *peaked* in 2022.|||n|',
+        'level off|phrasal verb|B2|ˈlevl ɒf|to stop rising or falling|выровняться|Growth has *levelled off*.|Prices *levelled off* in spring.|||n|',
+        'steadily|adverb|B2|ˈstedəli|gradually and regularly|стабильно, постепенно|Profits rose *steadily*.|The number of users grew *steadily*.|||n|',
+        'sharply|adverb|B2|ˈʃɑːpli|suddenly and by a large amount|резко|Prices rose *sharply*.|Sales fell *sharply* in March.||dramatically|slightly|n|',
+        'slightly|adverb|B1+|ˈslaɪtli|a little|слегка, незначительно|Numbers fell *slightly*.|The rate increased *slightly*.|||sharply|n|',
+        'percentage|noun|B1+|pəˈsentɪdʒ|an amount out of 100|процент|What *percentage* of people agree?|A small *percentage* voted against.|||n|',
+        'average|noun|B1|ˈævərɪdʒ|the usual or middle amount|среднее значение|The *average* salary is €30,000.|On *average*, people sleep seven hours.|on average|mean||n|',
+        'figure|noun|B1+|ˈfɪɡə|a number|цифра, показатель|The latest *figures* show growth.|Sales *figures* were good.|sales figures|number||n|',
+        'chart|noun|B1+|tʃɑːt|a diagram showing information|диаграмма|The *chart* shows sales by month.|Look at this pie *chart*.|bar chart;pie chart|graph||n|',
+        'survey|noun|B1+|ˈsɜːveɪ|a set of questions asked to many people|опрос|A *survey* of 1,000 people showed…|Fill in our customer *survey*.|carry out a survey|poll||n|',
+        'majority|noun|B2|məˈdʒɒrəti|more than half|большинство|The *majority* of students passed.|A large *majority* voted yes.|vast majority|||minority|n|',
+        'minority|noun|B2|maɪˈnɒrəti|less than half|меньшинство|Only a *minority* disagreed.|A small *minority* caused problems.|||majority|n|',
+        'trend|noun|B1+|trend|a general direction of change|тенденция|There’s a *trend* towards remote work.|The *trend* is upwards.|upward trend|tendency||n|',
+        'data|noun|B1+|ˈdeɪtə|facts and numbers|данные|We collected *data* from 500 users.|The *data* shows a clear pattern.|collect data;analyse data|information||n|',
+        'analyse|verb|B2|ˈænəlaɪz|to examine in detail|анализировать|We *analysed* the results.|Experts *analysed* the data.|analyse data|examine||n|',
+        'approximately|adverb|B2|əˈprɒksɪmətli|about, roughly|примерно|*Approximately* 200 people attended.|It costs *approximately* €50.||roughly;about|exactly|f|',
+        'double|verb|B1+|ˈdʌbl|to become twice as big|удвоиться|The price has *doubled*.|Our sales *doubled* in a year.|||halve|n|',
+        'halve|verb|B2|hɑːv|to reduce by half|сократить вдвое|We *halved* our costs.|The number of accidents was *halved*.|||double|n|',
+        'fluctuate|verb|B2|ˈflʌktʃueɪt|to go up and down|колебаться|Prices *fluctuate* from week to week.|Visitor numbers *fluctuate* by season.|||f|',
+        'statistic|noun|B2|stəˈtɪstɪk|a number that represents a fact|статистический показатель|This *statistic* is shocking.|*Statistics* show crime is falling.|||n|',
+        'correlation|noun|B2+|ˌkɒrəˈleɪʃn|a connection between two things|корреляция|There’s a *correlation* between sleep and grades.|*Correlation* isn’t causation.|||f|',
+        'one in five|phrase|B1+|wʌn ɪn faɪv|20 percent|каждый пятый|*One in five* adults smokes.|Nearly *one in five* children is overweight.|||n|',
+        'reach a high|phrase|B2|riːtʃ ə haɪ|to get to the highest level|достичь максимума|Unemployment *reached a high* of 12%.|Prices *reached* a record *high*.|reach a record high|||n|',
+      ],
+      g: ['After rising for months, sales have finally levelled {off|up|out|down}. # level off.', 'The vast {majority|majorly|major|majesty} of customers were satisfied. # majority.'],
+    },
+  ],
+});
