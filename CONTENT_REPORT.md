@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:23:02.443Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:25:01.512Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:23:02.44
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 9,430 | ❌ 570 |
-| Grammar questions — playable variants | 10,000 | 45,507 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 9,640 | ❌ 360 |
+| Grammar questions — playable variants | 10,000 | 46,497 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 153 | ✅ 0 |
+| Interactive texts | 150 | 158 | ✅ 0 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:23:02.44
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 19033 |
-| fill_gap | 14828 |
-| correct_incorrect | 8634 |
-| find_mistake | 8560 |
-| click_option | 7357 |
-| drag_drop | 7251 |
+| multiple_choice | 19183 |
+| fill_gap | 14978 |
+| correct_incorrect | 8814 |
+| find_mistake | 8740 |
+| click_option | 7507 |
+| drag_drop | 7401 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 461 |
-| sentence_builder | 403 |
-| interactive_text | 153 |
+| transformation | 471 |
+| sentence_builder | 418 |
+| interactive_text | 158 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -204,11 +204,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Linking Words and Complex Sentences | Purpose and Result | B2 | 57 | 275 | 3 |
 | Linking Words and Complex Sentences | Concession | B2+ | 59 | 282 | 1 |
 | Linking Words and Complex Sentences | Mixed Linking Words | B2 | 57 | 270 | 3 |
-| Questions and Sentence Structure | Direct Questions | B1 | 14 | 57 | 46 |
-| Questions and Sentence Structure | Indirect Questions | B1+ | 12 | 50 | 48 |
-| Questions and Sentence Structure | Subject and Object Questions | B1+ | 11 | 48 | 49 |
-| Questions and Sentence Structure | Question Tags | B1+ | 13 | 62 | 47 |
-| Questions and Sentence Structure | Negative Questions | B2 | 8 | 40 | 52 |
+| Questions and Sentence Structure | Direct Questions | B1 | 56 | 255 | 4 |
+| Questions and Sentence Structure | Indirect Questions | B1+ | 54 | 248 | 6 |
+| Questions and Sentence Structure | Subject and Object Questions | B1+ | 53 | 246 | 7 |
+| Questions and Sentence Structure | Question Tags | B1+ | 55 | 260 | 5 |
+| Questions and Sentence Structure | Negative Questions | B2 | 50 | 238 | 10 |
 | Questions and Sentence Structure | Word Order | B1 | 11 | 43 | 49 |
 | Questions and Sentence Structure | Subject-Verb Agreement | B1+ | 13 | 62 | 47 |
 | Questions and Sentence Structure | Auxiliary Verbs | B1+ | 10 | 48 | 50 |
@@ -411,4 +411,5 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 ## Validation
 
 - Errors: **0**
-- Warnings: **0**
+- Warnings: **1**
+  - negative-questions_tx_d5md7t: interactive text has only 98 words
