@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:07:38.709Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:09:46.141Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:07:38.70
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 7,720 | ❌ 2,280 |
-| Grammar questions — playable variants | 10,000 | 37,029 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 7,990 | ❌ 2,010 |
+| Grammar questions — playable variants | 10,000 | 38,379 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 120 | ❌ 30 |
+| Interactive texts | 150 | 125 | ❌ 25 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:07:38.70
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 17719 |
-| fill_gap | 13514 |
-| correct_incorrect | 7122 |
-| find_mistake | 7048 |
-| click_option | 6043 |
-| drag_drop | 5937 |
+| multiple_choice | 17929 |
+| fill_gap | 13724 |
+| correct_incorrect | 7362 |
+| find_mistake | 7288 |
+| click_option | 6253 |
+| drag_drop | 6147 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 395 |
-| sentence_builder | 304 |
-| interactive_text | 120 |
+| transformation | 405 |
+| sentence_builder | 319 |
+| interactive_text | 125 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -171,11 +171,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Adjectives and Adverbs | Comparative Structures | B2 | 64 | 317 | 0 |
 | Adjectives and Adverbs | The More … The More | B2 | 64 | 312 | 0 |
 | Adjectives and Adverbs | Gradable and Non-gradable Adjectives | B2 | 64 | 317 | 0 |
-| Adjectives and Adverbs | Strong Adjectives | B2 | 10 | 51 | 50 |
-| Adjectives and Adverbs | Adjectives Ending in -ed and -ing | B1 | 14 | 58 | 46 |
-| Adjectives and Adverbs | Order of Adjectives | B1+ | 10 | 42 | 50 |
-| Adjectives and Adverbs | Hard vs Hardly, Late vs Lately | B1+ | 12 | 55 | 48 |
-| Adjectives and Adverbs | Mixed Adjectives and Adverbs | B1+ | 10 | 47 | 50 |
+| Adjectives and Adverbs | Strong Adjectives | B2 | 64 | 321 | 0 |
+| Adjectives and Adverbs | Adjectives Ending in -ed and -ing | B1 | 68 | 328 | 0 |
+| Adjectives and Adverbs | Order of Adjectives | B1+ | 64 | 312 | 0 |
+| Adjectives and Adverbs | Hard vs Hardly, Late vs Lately | B1+ | 66 | 325 | 0 |
+| Adjectives and Adverbs | Mixed Adjectives and Adverbs | B1+ | 64 | 317 | 0 |
 | Prepositions | Prepositions of Time | B1 | 15 | 69 | 45 |
 | Prepositions | Prepositions of Place | B1 | 14 | 68 | 46 |
 | Prepositions | Prepositions of Movement | B1 | 13 | 62 | 47 |
@@ -411,4 +411,5 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 ## Validation
 
 - Errors: **0**
-- Warnings: **0**
+- Warnings: **1**
+  - order-of-adjectives_tx_nd1t7r: interactive text has only 99 words
