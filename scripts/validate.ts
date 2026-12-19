@@ -25,7 +25,7 @@ export function validateQuestions(qs: Question[]): Issue[] {
     // duplicate content (same mechanic, same text) inside a topic
     if (q.type !== 'flashcard') {
       const key = `${q.topicId}|${q.type}|${basicNormalize((q.context || '') + q.question + (q.original || '') + (q.text || '') + JSON.stringify(q.pairs || q.groups || q.tokens || ''))}|${JSON.stringify(q.correctAnswer)}`;
-      if (texts.has(key)) err(q.id, `duplicate of ${texts.get(key)}`);
+      if (texts.has(key)) err(q.id, `duplicate of ${texts.get(key)}: "${(q.question || q.original || q.text || "").slice(0, 70)}"`);
       texts.set(key, q.id);
     }
 
