@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:31:21.646Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:35:03.909Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,8 +14,8 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:31:21.64
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 10,297 | ✅ 0 |
-| Grammar questions — playable variants | 10,000 | 49,629 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 10,525 | ✅ 0 |
+| Grammar questions — playable variants | 10,000 | 50,997 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
@@ -30,12 +30,12 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:31:21.64
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 19660 |
-| fill_gap | 15455 |
-| correct_incorrect | 9381 |
-| find_mistake | 9307 |
-| click_option | 7984 |
-| drag_drop | 7878 |
+| multiple_choice | 19888 |
+| fill_gap | 15683 |
+| correct_incorrect | 9609 |
+| find_mistake | 9535 |
+| click_option | 8212 |
+| drag_drop | 8106 |
 | flashcard | 3096 |
 | matching | 841 |
 | transformation | 501 |
@@ -63,59 +63,59 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Present Tenses | Present Perfect | B1 | 63 | 285 | 0 |
 | Present Tenses | Present Perfect Continuous | B1+ | 61 | 287 | 0 |
 | Present Tenses | Present Perfect vs Past Simple | B1 | 63 | 290 | 0 |
-| Present Tenses | Present Perfect Simple vs Continuous | B2 | 59 | 284 | 1 |
+| Present Tenses | Present Perfect Simple vs Continuous | B2 | 60 | 290 | 0 |
 | Present Tenses | Already, Yet, Still, Just | B1 | 63 | 294 | 0 |
 | Present Tenses | For and Since | B1 | 63 | 312 | 0 |
-| Present Tenses | Been vs Gone | B1 | 57 | 287 | 3 |
-| Present Tenses | Mixed Present Tenses | B1+ | 56 | 287 | 4 |
+| Present Tenses | Been vs Gone | B1 | 60 | 305 | 0 |
+| Present Tenses | Mixed Present Tenses | B1+ | 60 | 311 | 0 |
 | Past Tenses | Past Simple | B1 | 63 | 299 | 0 |
 | Past Tenses | Past Continuous | B1 | 61 | 291 | 0 |
-| Past Tenses | Past Simple vs Past Continuous | B1 | 58 | 272 | 2 |
-| Past Tenses | Past Perfect | B1+ | 59 | 279 | 1 |
-| Past Tenses | Past Perfect Continuous | B2 | 58 | 283 | 2 |
-| Past Tenses | Narrative Tenses | B1+ | 55 | 269 | 5 |
-| Past Tenses | Used to | B1 | 58 | 273 | 2 |
-| Past Tenses | Would for Past Habits | B2 | 55 | 274 | 5 |
-| Past Tenses | Used to vs Be Used to vs Get Used to | B2 | 57 | 272 | 3 |
-| Past Tenses | Mixed Past Tenses | B1+ | 55 | 268 | 5 |
+| Past Tenses | Past Simple vs Past Continuous | B1 | 60 | 284 | 0 |
+| Past Tenses | Past Perfect | B1+ | 60 | 285 | 0 |
+| Past Tenses | Past Perfect Continuous | B2 | 60 | 295 | 0 |
+| Past Tenses | Narrative Tenses | B1+ | 60 | 299 | 0 |
+| Past Tenses | Used to | B1 | 60 | 285 | 0 |
+| Past Tenses | Would for Past Habits | B2 | 60 | 304 | 0 |
+| Past Tenses | Used to vs Be Used to vs Get Used to | B2 | 60 | 290 | 0 |
+| Past Tenses | Mixed Past Tenses | B1+ | 60 | 298 | 0 |
 | Future Forms | Will | B1 | 64 | 314 | 0 |
 | Future Forms | Be Going to | B1 | 61 | 301 | 0 |
-| Future Forms | Present Continuous for Future Arrangements | B1 | 59 | 293 | 1 |
-| Future Forms | Present Simple for Timetables | B1 | 56 | 285 | 4 |
+| Future Forms | Present Continuous for Future Arrangements | B1 | 60 | 299 | 0 |
+| Future Forms | Present Simple for Timetables | B1 | 60 | 309 | 0 |
 | Future Forms | Future Continuous | B1+ | 60 | 299 | 0 |
-| Future Forms | Future Perfect | B2 | 56 | 275 | 4 |
-| Future Forms | Future Perfect Continuous | B2+ | 56 | 285 | 4 |
+| Future Forms | Future Perfect | B2 | 60 | 299 | 0 |
+| Future Forms | Future Perfect Continuous | B2+ | 60 | 309 | 0 |
 | Future Forms | Future Time Clauses | B1+ | 62 | 307 | 0 |
 | Future Forms | Predictions and Intentions | B1+ | 62 | 302 | 0 |
-| Future Forms | Future in the Past | B2+ | 58 | 292 | 2 |
-| Future Forms | Mixed Future Forms | B1+ | 58 | 294 | 2 |
-| Modal Verbs | Can, Could, Be Able to | B1 | 59 | 274 | 1 |
+| Future Forms | Future in the Past | B2+ | 60 | 304 | 0 |
+| Future Forms | Mixed Future Forms | B1+ | 60 | 306 | 0 |
+| Modal Verbs | Can, Could, Be Able to | B1 | 60 | 280 | 0 |
 | Modal Verbs | Must and Have to | B1 | 60 | 275 | 0 |
-| Modal Verbs | Mustn't vs Don't Have to | B1 | 58 | 267 | 2 |
-| Modal Verbs | Should and Ought to | B1 | 58 | 268 | 2 |
-| Modal Verbs | May, Might and Could | B1 | 57 | 266 | 3 |
+| Modal Verbs | Mustn't vs Don't Have to | B1 | 60 | 279 | 0 |
+| Modal Verbs | Should and Ought to | B1 | 60 | 280 | 0 |
+| Modal Verbs | May, Might and Could | B1 | 60 | 284 | 0 |
 | Modal Verbs | Modal Verbs of Deduction | B2 | 64 | 294 | 0 |
-| Modal Verbs | Modal Verbs of Obligation | B1+ | 58 | 268 | 2 |
-| Modal Verbs | Modal Verbs of Permission | B1 | 57 | 267 | 3 |
-| Modal Verbs | Modal Verbs of Possibility | B1+ | 57 | 276 | 3 |
-| Modal Verbs | Should Have Done | B1+ | 59 | 274 | 1 |
-| Modal Verbs | Could Have Done | B2 | 58 | 272 | 2 |
-| Modal Verbs | Must Have Done | B2 | 56 | 265 | 4 |
-| Modal Verbs | Needn't Have Done | B2 | 56 | 260 | 4 |
-| Modal Verbs | Past Modals | B2 | 58 | 276 | 2 |
-| Modal Verbs | Mixed Modal Verbs | B1+ | 59 | 287 | 1 |
+| Modal Verbs | Modal Verbs of Obligation | B1+ | 60 | 280 | 0 |
+| Modal Verbs | Modal Verbs of Permission | B1 | 60 | 285 | 0 |
+| Modal Verbs | Modal Verbs of Possibility | B1+ | 60 | 294 | 0 |
+| Modal Verbs | Should Have Done | B1+ | 60 | 280 | 0 |
+| Modal Verbs | Could Have Done | B2 | 60 | 284 | 0 |
+| Modal Verbs | Must Have Done | B2 | 60 | 289 | 0 |
+| Modal Verbs | Needn't Have Done | B2 | 60 | 284 | 0 |
+| Modal Verbs | Past Modals | B2 | 60 | 288 | 0 |
+| Modal Verbs | Mixed Modal Verbs | B1+ | 60 | 293 | 0 |
 | Conditionals and Unreal Situations | Zero Conditional | B1 | 61 | 294 | 0 |
 | Conditionals and Unreal Situations | First Conditional | B1 | 64 | 303 | 0 |
 | Conditionals and Unreal Situations | Second Conditional | B1 | 67 | 312 | 0 |
 | Conditionals and Unreal Situations | Third Conditional | B1+ | 65 | 305 | 0 |
 | Conditionals and Unreal Situations | Mixed Conditionals | B2 | 61 | 290 | 0 |
 | Conditionals and Unreal Situations | Unless | B1+ | 60 | 284 | 0 |
-| Conditionals and Unreal Situations | Provided That and As Long As | B2 | 59 | 283 | 1 |
-| Conditionals and Unreal Situations | In Case vs If | B2 | 59 | 283 | 1 |
+| Conditionals and Unreal Situations | Provided That and As Long As | B2 | 60 | 289 | 0 |
+| Conditionals and Unreal Situations | In Case vs If | B2 | 60 | 289 | 0 |
 | Conditionals and Unreal Situations | I Wish | B1+ | 64 | 304 | 0 |
-| Conditionals and Unreal Situations | If Only | B2 | 59 | 287 | 1 |
+| Conditionals and Unreal Situations | If Only | B2 | 60 | 293 | 0 |
 | Conditionals and Unreal Situations | Would Rather | B2 | 61 | 286 | 0 |
-| Conditionals and Unreal Situations | It's Time | B2 | 59 | 283 | 1 |
+| Conditionals and Unreal Situations | It's Time | B2 | 60 | 289 | 0 |
 | Conditionals and Unreal Situations | Hypothetical Situations | B2 | 61 | 295 | 0 |
 | Conditionals and Unreal Situations | Conditionals Review | B1+ | 61 | 289 | 0 |
 | Passive Voice | Present Passive | B1 | 65 | 305 | 0 |
@@ -125,9 +125,9 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Passive Voice | Passive with Modal Verbs | B1+ | 61 | 290 | 0 |
 | Passive Voice | Active vs Passive | B1+ | 61 | 290 | 0 |
 | Passive Voice | Have Something Done | B1+ | 60 | 284 | 0 |
-| Passive Voice | Get Something Done | B1+ | 58 | 277 | 2 |
+| Passive Voice | Get Something Done | B1+ | 60 | 289 | 0 |
 | Passive Voice | Reporting Passive | B2 | 60 | 284 | 0 |
-| Passive Voice | Personal and Impersonal Passive | B2+ | 58 | 276 | 2 |
+| Passive Voice | Personal and Impersonal Passive | B2+ | 60 | 288 | 0 |
 | Passive Voice | Mixed Passive Structures | B2 | 60 | 288 | 0 |
 | Reported Speech | Reported Statements | B1+ | 68 | 323 | 0 |
 | Reported Speech | Reported Questions | B1+ | 67 | 317 | 0 |
@@ -193,37 +193,37 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Relative Clauses | Prepositions in Relative Clauses | B2 | 64 | 313 | 0 |
 | Relative Clauses | Reduced Relative Clauses | B2+ | 65 | 318 | 0 |
 | Linking Words and Complex Sentences | Although, Even Though, Despite | B1+ | 62 | 292 | 0 |
-| Linking Words and Complex Sentences | However and Nevertheless | B1+ | 57 | 275 | 3 |
-| Linking Words and Complex Sentences | Because, Since, As | B1 | 57 | 275 | 3 |
-| Linking Words and Complex Sentences | Because of and Due to | B1+ | 59 | 283 | 1 |
-| Linking Words and Complex Sentences | So That and In Order to | B1+ | 59 | 282 | 1 |
-| Linking Words and Complex Sentences | Therefore and As a Result | B1+ | 57 | 275 | 3 |
-| Linking Words and Complex Sentences | Whereas and While | B2 | 56 | 269 | 4 |
-| Linking Words and Complex Sentences | Addition and Contrast | B1+ | 58 | 281 | 2 |
-| Linking Words and Complex Sentences | Cause and Effect | B2 | 57 | 275 | 3 |
-| Linking Words and Complex Sentences | Purpose and Result | B2 | 57 | 275 | 3 |
-| Linking Words and Complex Sentences | Concession | B2+ | 59 | 282 | 1 |
-| Linking Words and Complex Sentences | Mixed Linking Words | B2 | 57 | 270 | 3 |
-| Questions and Sentence Structure | Direct Questions | B1 | 56 | 255 | 4 |
-| Questions and Sentence Structure | Indirect Questions | B1+ | 54 | 248 | 6 |
-| Questions and Sentence Structure | Subject and Object Questions | B1+ | 53 | 246 | 7 |
-| Questions and Sentence Structure | Question Tags | B1+ | 55 | 260 | 5 |
-| Questions and Sentence Structure | Negative Questions | B2 | 50 | 238 | 10 |
-| Questions and Sentence Structure | Word Order | B1 | 53 | 241 | 7 |
-| Questions and Sentence Structure | Subject-Verb Agreement | B1+ | 57 | 272 | 3 |
-| Questions and Sentence Structure | Auxiliary Verbs | B1+ | 52 | 246 | 8 |
-| Questions and Sentence Structure | So Do I and Neither Do I | B1 | 52 | 250 | 8 |
-| Questions and Sentence Structure | Embedded Questions | B2 | 51 | 239 | 9 |
+| Linking Words and Complex Sentences | However and Nevertheless | B1+ | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Because, Since, As | B1 | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Because of and Due to | B1+ | 60 | 289 | 0 |
+| Linking Words and Complex Sentences | So That and In Order to | B1+ | 60 | 288 | 0 |
+| Linking Words and Complex Sentences | Therefore and As a Result | B1+ | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Whereas and While | B2 | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Addition and Contrast | B1+ | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Cause and Effect | B2 | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Purpose and Result | B2 | 60 | 293 | 0 |
+| Linking Words and Complex Sentences | Concession | B2+ | 60 | 288 | 0 |
+| Linking Words and Complex Sentences | Mixed Linking Words | B2 | 60 | 288 | 0 |
+| Questions and Sentence Structure | Direct Questions | B1 | 60 | 279 | 0 |
+| Questions and Sentence Structure | Indirect Questions | B1+ | 60 | 284 | 0 |
+| Questions and Sentence Structure | Subject and Object Questions | B1+ | 60 | 288 | 0 |
+| Questions and Sentence Structure | Question Tags | B1+ | 60 | 290 | 0 |
+| Questions and Sentence Structure | Negative Questions | B2 | 60 | 298 | 0 |
+| Questions and Sentence Structure | Word Order | B1 | 60 | 283 | 0 |
+| Questions and Sentence Structure | Subject-Verb Agreement | B1+ | 60 | 290 | 0 |
+| Questions and Sentence Structure | Auxiliary Verbs | B1+ | 60 | 294 | 0 |
+| Questions and Sentence Structure | So Do I and Neither Do I | B1 | 60 | 298 | 0 |
+| Questions and Sentence Structure | Embedded Questions | B2 | 60 | 293 | 0 |
 | Advanced Grammar | Inversion | B2+ | 62 | 291 | 0 |
-| Advanced Grammar | Cleft Sentences | B2+ | 59 | 282 | 1 |
-| Advanced Grammar | Participle Clauses | B2+ | 58 | 276 | 2 |
-| Advanced Grammar | Emphasis | B2+ | 57 | 276 | 3 |
-| Advanced Grammar | Substitution and Ellipsis | B2+ | 57 | 280 | 3 |
-| Advanced Grammar | Hedging | B2+ | 53 | 247 | 7 |
-| Advanced Grammar | Advanced Comparison | B2+ | 51 | 239 | 9 |
-| Advanced Grammar | Advanced Conditionals | B2+ | 53 | 246 | 7 |
-| Advanced Grammar | Formal and Informal Structures | B2 | 51 | 243 | 9 |
-| Advanced Grammar | Common Grammatical Mistakes | B2 | 55 | 254 | 5 |
+| Advanced Grammar | Cleft Sentences | B2+ | 60 | 288 | 0 |
+| Advanced Grammar | Participle Clauses | B2+ | 60 | 288 | 0 |
+| Advanced Grammar | Emphasis | B2+ | 60 | 294 | 0 |
+| Advanced Grammar | Substitution and Ellipsis | B2+ | 60 | 298 | 0 |
+| Advanced Grammar | Hedging | B2+ | 60 | 289 | 0 |
+| Advanced Grammar | Advanced Comparison | B2+ | 60 | 293 | 0 |
+| Advanced Grammar | Advanced Conditionals | B2+ | 60 | 288 | 0 |
+| Advanced Grammar | Formal and Informal Structures | B2 | 60 | 297 | 0 |
+| Advanced Grammar | Common Grammatical Mistakes | B2 | 60 | 284 | 0 |
 
 ## Vocabulary by topic
 

@@ -38,7 +38,7 @@ The build is static and uses a relative base path plus hash routing, so `dist/` 
 ## Project structure
 
 ```
-content-src/        authoring sources (grammar/*.ts, vocab/*.ts) — the DSL is documented in content-src/dsl.ts
+content-src/        authoring sources (grammar/*.ts, grammar-extra/*.ts, vocab/*.ts) — the DSL is documented in content-src/dsl.ts
 scripts/            content compiler, vocabulary exercise generator, validator, report
 src/engine/         universal exercise runner, results screen, one component per mechanic
 src/lib/            grading, answer normalisation, variants, SRS, sessions, sharing, import

@@ -35,24 +35,30 @@ Actual state of the project. Content numbers come from `CONTENT_REPORT.md`, whic
 - **23,789 vocabulary exercises** (each word × several mechanics + authored items); 35,029 playable exercises in total.
 - Validator: 0 errors, 0 warnings. Unit tests: 19/19 passed.
 
+## Stage 3 — done (grammar depth)
+
+- **Every one of the 168 grammar subtopics now has at least 60 authored items** (average 62.6; was 9–30). Each subtopic received gap-fill items with typing base forms where useful, error-correction items, key-word transformations, sentence-builder items and an interactive text.
+- **10,525 authored grammar items** (was 2,208) → **50,997 playable grammar exercises** after automatic variants (multiple choice, tap-in-sentence, typing, drag & drop, correct/incorrect, find the mistake).
+- **173 interactive texts** (was 10), 100–250 words each, one per subtopic group plus the originals.
+- Content lives in `content-src/grammar-extra/*.ts` and is merged into the existing subtopics by id (`extra({ subtopicId: { g, c, t, s, tx, … } })`); an unknown id is a build error.
+- Distractors were reviewed so that a “wrong” option is never also acceptable (e.g. Past Simple vs Past Perfect after *because*, *each/every* with a singular noun, *try doing / try to do*, BrE/AmE prepositions such as *at/on the weekend*).
+- Validator got a new rule: a gap item may contain only one `{…}` gap. It found three published items with a second, unparsed gap; they were fixed.
+- Checks: validator 0 errors / 0 warnings, unit tests 19/19, production build OK, end-to-end 87/87 with 0 console errors.
+
 ## What is still missing against the full brief
 
 | Area | Now | Target | Gap |
 |---|---:|---:|---:|
-| Authored grammar items | 2,208 | 10,000 | ~7,800 (playable variants: 9,647) |
-| Interactive texts | 10 | 150 | 140 |
 | Distinct words overall (no repeats across topics) | 2,741 | 3,000 | 259 (per-topic count 3,096 meets the target) |
-| Practice per grammar subtopic | 9–30 items | 60 | see CONTENT_REPORT table |
 
-The engine, validator and report scale without code changes: every gap above is content work in `content-src/`.
+Every other number in the brief is met; see `CONTENT_REPORT.md`.
 
 ## Next stages
 
-1. **Stage 3 — grammar depth**: bring every subtopic to ≥ 60 authored items and add 140 interactive texts (one per subtopic group).
-2. **Stage 4 — sync (optional)**: Supabase adapter. The store is already isolated in `src/store/useStore.ts` and persisted through a single storage adapter (`idbStorage`); adding a Supabase-backed storage plus auth is a drop-in change. Homework results could then be returned to the teacher.
-3. **Stage 5 — polish**: recorded audio for the most frequent words (currently browser speech synthesis), more illustrations, translations of explanations (optional).
+1. **Stage 4 — sync (optional)**: Supabase adapter. The store is already isolated in `src/store/useStore.ts` and persisted through a single storage adapter (`idbStorage`); adding a Supabase-backed storage plus auth is a drop-in change. Homework results could then be returned to the teacher.
+2. **Stage 5 — polish**: recorded audio for the most frequent words (currently browser speech synthesis), more illustrations, ~260 more distinct words, translations of explanations (optional).
 
 ## How to add content
-1. Edit or add a file in `content-src/grammar/` or `content-src/vocab/` (format documented at the top of `content-src/dsl.ts`).
+1. Edit or add a file in `content-src/grammar/`, `content-src/grammar-extra/` (extra items for existing subtopics) or `content-src/vocab/` (format documented at the top of `content-src/dsl.ts`).
 2. `npm run content` — compiles to `src/content/generated/**`, validates, regenerates `CONTENT_REPORT.md`.
 3. `npm test && npm run build && npm run test:e2e`.
