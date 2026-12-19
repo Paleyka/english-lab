@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T09:55:20.668Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:00:11.985Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,34 +13,34 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T09:55:20.66
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 29 | ❌ 61 |
+| Vocabulary topics (thematic) | 90 | 41 | ❌ 49 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 7,729 | ❌ 271 |
-| Lexical units (all collections) | 3,000 | 854 | ❌ 2,146 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 10,271 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,154 | ❌ 1,846 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 580 | ✅ 0 |
+| Discussion questions | 500 | 616 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 5734 |
-| fill_gap | 3660 |
-| correct_incorrect | 2009 |
-| find_mistake | 1948 |
-| click_option | 1633 |
-| drag_drop | 1527 |
-| flashcard | 854 |
-| matching | 302 |
+| multiple_choice | 7064 |
+| fill_gap | 4489 |
+| correct_incorrect | 2038 |
+| find_mistake | 1972 |
+| click_option | 1657 |
+| drag_drop | 1551 |
+| flashcard | 1154 |
+| matching | 393 |
 | transformation | 165 |
 | context_detective | 106 |
 | sentence_builder | 58 |
-| sorting | 42 |
+| sorting | 53 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
@@ -254,8 +254,20 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Work and Career | Work-Life Balance and Workplace Conflicts | topic | 25 | 215 | 0 | 0 |
 | Business and Finance | Budgeting, Investment and Risk | topic | 20 | 188 | 5 | 0 |
 | Business and Finance | Marketing, Sales and Negotiation | topic | 20 | 182 | 5 | 0 |
+| Business and Finance | Money and Banking | topic | 25 | 215 | 0 | 0 |
+| Business and Finance | Entrepreneurship and Start-ups | topic | 25 | 217 | 0 | 0 |
+| Business and Finance | Advertising and Customer Service | topic | 25 | 216 | 0 | 0 |
+| Business and Finance | Management, Strategy and Business Ethics | topic | 25 | 217 | 0 | 0 |
 | Society and Modern Life | Social Issues and Urban Life | topic | 20 | 186 | 5 | 0 |
+| Society and Modern Life | Education | topic | 25 | 213 | 0 | 0 |
+| Society and Modern Life | Politics, Crime and Justice | topic | 25 | 222 | 0 | 0 |
+| Society and Modern Life | Migration and Cultural Differences | topic | 25 | 212 | 0 | 0 |
+| Society and Modern Life | Globalisation, Consumerism and Living Standards | topic | 25 | 194 | 0 | 0 |
 | Technology and Science | Artificial Intelligence and Digital Life | topic | 20 | 182 | 5 | 0 |
+| Technology and Science | Social Media and Digital Communication | topic | 25 | 194 | 0 | 0 |
+| Technology and Science | Cybersecurity and Online Privacy | topic | 25 | 209 | 0 | 0 |
+| Technology and Science | Innovation, Science and Space | topic | 25 | 226 | 0 | 0 |
+| Technology and Science | Automation and the Future of Work | topic | 25 | 207 | 0 | 0 |
 | Psychology and Personal Development | Motivation, Stress and Personal Growth | topic | 20 | 188 | 5 | 0 |
 | Nature and Environment | Climate Change and Sustainability | topic | 20 | 188 | 5 | 0 |
 | Culture and Media | Films, Series and the News | topic | 20 | 183 | 5 | 0 |
