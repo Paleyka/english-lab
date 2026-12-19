@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:48:03.092Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:50:03.409Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:48:03.09
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 5,489 | ❌ 4,511 |
-| Grammar questions — playable variants | 10,000 | 25,911 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 5,697 | ❌ 4,303 |
+| Grammar questions — playable variants | 10,000 | 26,943 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 78 | ❌ 72 |
+| Interactive texts | 150 | 82 | ❌ 68 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:48:03.09
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 15992 |
-| fill_gap | 11787 |
-| correct_incorrect | 5143 |
-| find_mistake | 5069 |
-| click_option | 4316 |
-| drag_drop | 4210 |
+| multiple_choice | 16152 |
+| fill_gap | 11947 |
+| correct_incorrect | 5327 |
+| find_mistake | 5253 |
+| click_option | 4476 |
+| drag_drop | 4370 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 311 |
-| sentence_builder | 178 |
+| transformation | 319 |
+| sentence_builder | 190 |
 | context_detective | 106 |
 | sorting | 87 |
-| interactive_text | 78 |
+| interactive_text | 82 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -129,10 +129,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Passive Voice | Reporting Passive | B2 | 60 | 284 | 0 |
 | Passive Voice | Personal and Impersonal Passive | B2+ | 58 | 276 | 2 |
 | Passive Voice | Mixed Passive Structures | B2 | 60 | 288 | 0 |
-| Reported Speech | Reported Statements | B1+ | 16 | 65 | 44 |
-| Reported Speech | Reported Questions | B1+ | 15 | 59 | 45 |
-| Reported Speech | Reported Commands | B1+ | 10 | 43 | 50 |
-| Reported Speech | Reported Requests | B1+ | 8 | 35 | 52 |
+| Reported Speech | Reported Statements | B1+ | 68 | 323 | 0 |
+| Reported Speech | Reported Questions | B1+ | 67 | 317 | 0 |
+| Reported Speech | Reported Commands | B1+ | 62 | 301 | 0 |
+| Reported Speech | Reported Requests | B1+ | 60 | 293 | 0 |
 | Reported Speech | Reporting Verbs | B2 | 17 | 71 | 43 |
 | Reported Speech | Changes in Time Expressions | B1+ | 10 | 48 | 50 |
 | Reported Speech | Say vs Tell | B1 | 13 | 57 | 47 |
