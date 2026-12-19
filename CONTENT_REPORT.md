@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:14:23.603Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:16:08.356Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:14:23.60
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 8,476 | ❌ 1,524 |
-| Grammar questions — playable variants | 10,000 | 40,809 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 8,692 | ❌ 1,308 |
+| Grammar questions — playable variants | 10,000 | 41,889 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 134 | ❌ 16 |
+| Interactive texts | 150 | 138 | ❌ 12 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,17 +30,17 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T18:14:23.60
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 18307 |
-| fill_gap | 14102 |
-| correct_incorrect | 7794 |
-| find_mistake | 7720 |
-| click_option | 6631 |
-| drag_drop | 6525 |
+| multiple_choice | 18475 |
+| fill_gap | 14270 |
+| correct_incorrect | 7986 |
+| find_mistake | 7912 |
+| click_option | 6799 |
+| drag_drop | 6693 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 423 |
-| sentence_builder | 346 |
-| interactive_text | 134 |
+| transformation | 431 |
+| sentence_builder | 358 |
+| interactive_text | 138 |
 | context_detective | 106 |
 | sorting | 87 |
 | odd_one_out | 32 |
@@ -185,10 +185,10 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Prepositions | Dependent Prepositions | B2 | 65 | 323 | 0 |
 | Prepositions | Prepositional Phrases | B2 | 66 | 329 | 0 |
 | Prepositions | Common Preposition Mistakes | B1+ | 67 | 331 | 0 |
-| Relative Clauses | Who, Which, That | B1 | 14 | 58 | 46 |
-| Relative Clauses | Whose, Where, When | B1+ | 14 | 58 | 46 |
-| Relative Clauses | Defining Relative Clauses | B1+ | 9 | 41 | 51 |
-| Relative Clauses | Non-defining Relative Clauses | B2 | 11 | 48 | 49 |
+| Relative Clauses | Who, Which, That | B1 | 68 | 328 | 0 |
+| Relative Clauses | Whose, Where, When | B1+ | 68 | 328 | 0 |
+| Relative Clauses | Defining Relative Clauses | B1+ | 63 | 311 | 0 |
+| Relative Clauses | Non-defining Relative Clauses | B2 | 65 | 318 | 0 |
 | Relative Clauses | Omitting Relative Pronouns | B2 | 11 | 39 | 49 |
 | Relative Clauses | Prepositions in Relative Clauses | B2 | 10 | 43 | 50 |
 | Relative Clauses | Reduced Relative Clauses | B2+ | 11 | 48 | 49 |
