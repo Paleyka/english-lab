@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:40.923Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:05:21.697Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:40.92
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 49 | ❌ 41 |
+| Vocabulary topics (thematic) | 90 | 53 | ❌ 37 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 11,975 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,354 | ❌ 1,646 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 12,792 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,454 | ❌ 1,546 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 640 | ✅ 0 |
+| Discussion questions | 500 | 652 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 7957 |
-| fill_gap | 5047 |
-| correct_incorrect | 2055 |
-| find_mistake | 1988 |
-| click_option | 1673 |
-| drag_drop | 1567 |
-| flashcard | 1354 |
-| matching | 453 |
+| multiple_choice | 8379 |
+| fill_gap | 5318 |
+| correct_incorrect | 2064 |
+| find_mistake | 1996 |
+| click_option | 1681 |
+| drag_drop | 1575 |
+| flashcard | 1454 |
+| matching | 481 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 61 |
+| sorting | 64 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -240,6 +240,10 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Everyday Life | Clothes and Appearance | topic | 25 | 233 | 0 | 0 |
 | Everyday Life | Entertainment, Hobbies and Interests | topic | 25 | 220 | 0 | 0 |
 | Everyday Life | Transport and Getting Around | topic | 25 | 223 | 0 | 0 |
+| Everyday Life | Weather and Seasons | topic | 25 | 222 | 0 | 0 |
+| Everyday Life | Sports and Exercise | topic | 25 | 201 | 0 | 0 |
+| Everyday Life | Celebrations and Festivals | topic | 25 | 204 | 0 | 0 |
+| Everyday Life | Pets and Animals | topic | 25 | 190 | 0 | 0 |
 | People and Relationships | Personality and Character | topic | 20 | 210 | 5 | 0 |
 | People and Relationships | Emotions and Feelings | topic | 20 | 207 | 5 | 0 |
 | People and Relationships | Friendship | topic | 25 | 214 | 0 | 0 |
