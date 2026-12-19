@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:45:03.149Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:46:23.264Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:45:03.14
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 5,151 | ❌ 4,849 |
-| Grammar questions — playable variants | 10,000 | 24,261 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 5,296 | ❌ 4,704 |
+| Grammar questions — playable variants | 10,000 | 24,969 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 71 | ❌ 79 |
+| Interactive texts | 150 | 74 | ❌ 76 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:45:03.14
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 15738 |
-| fill_gap | 11533 |
-| correct_incorrect | 4847 |
-| find_mistake | 4773 |
-| click_option | 4062 |
-| drag_drop | 3956 |
+| multiple_choice | 15847 |
+| fill_gap | 11642 |
+| correct_incorrect | 4974 |
+| find_mistake | 4900 |
+| click_option | 4171 |
+| drag_drop | 4065 |
 | flashcard | 3096 |
 | matching | 841 |
-| transformation | 297 |
-| sentence_builder | 157 |
+| transformation | 303 |
+| sentence_builder | 166 |
 | context_detective | 106 |
 | sorting | 87 |
-| interactive_text | 71 |
+| interactive_text | 74 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -122,9 +122,9 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Passive Voice | Past Passive | B1 | 63 | 302 | 0 |
 | Passive Voice | Future Passive | B1+ | 60 | 289 | 0 |
 | Passive Voice | Perfect Passive | B2 | 60 | 289 | 0 |
-| Passive Voice | Passive with Modal Verbs | B1+ | 12 | 50 | 48 |
-| Passive Voice | Active vs Passive | B1+ | 13 | 56 | 47 |
-| Passive Voice | Have Something Done | B1+ | 12 | 50 | 48 |
+| Passive Voice | Passive with Modal Verbs | B1+ | 61 | 290 | 0 |
+| Passive Voice | Active vs Passive | B1+ | 61 | 290 | 0 |
+| Passive Voice | Have Something Done | B1+ | 60 | 284 | 0 |
 | Passive Voice | Get Something Done | B1+ | 10 | 43 | 50 |
 | Passive Voice | Reporting Passive | B2 | 12 | 50 | 48 |
 | Passive Voice | Personal and Impersonal Passive | B2+ | 10 | 42 | 50 |
