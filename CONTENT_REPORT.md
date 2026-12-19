@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:40:17.167Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T09:55:20.668Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,34 +13,34 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-18T12:40:17.16
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 17 | ❌ 73 |
+| Vocabulary topics (thematic) | 90 | 29 | ❌ 61 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 5,118 | ❌ 2,882 |
-| Lexical units (all collections) | 3,000 | 554 | ❌ 2,446 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 7,729 | ❌ 271 |
+| Lexical units (all collections) | 3,000 | 854 | ❌ 2,146 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 544 | ✅ 0 |
+| Discussion questions | 500 | 580 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 4295 |
-| fill_gap | 2874 |
-| correct_incorrect | 1974 |
-| find_mistake | 1920 |
-| click_option | 1605 |
-| drag_drop | 1499 |
-| flashcard | 554 |
-| matching | 204 |
+| multiple_choice | 5734 |
+| fill_gap | 3660 |
+| correct_incorrect | 2009 |
+| find_mistake | 1948 |
+| click_option | 1633 |
+| drag_drop | 1527 |
+| flashcard | 854 |
+| matching | 302 |
 | transformation | 165 |
 | context_detective | 106 |
 | sentence_builder | 58 |
-| sorting | 33 |
+| sorting | 42 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
@@ -236,10 +236,22 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Everyday Life | Travel and Tourism | topic | 25 | 231 | 0 | 0 |
 | Everyday Life | Health and Fitness | topic | 25 | 227 | 0 | 0 |
 | Everyday Life | Personal Finance | topic | 25 | 231 | 0 | 0 |
+| Everyday Life | Home and Household | topic | 25 | 215 | 0 | 0 |
+| Everyday Life | Clothes and Appearance | topic | 25 | 233 | 0 | 0 |
+| Everyday Life | Entertainment, Hobbies and Interests | topic | 25 | 220 | 0 | 0 |
+| Everyday Life | Transport and Getting Around | topic | 25 | 223 | 0 | 0 |
 | People and Relationships | Personality and Character | topic | 20 | 210 | 5 | 0 |
 | People and Relationships | Emotions and Feelings | topic | 20 | 207 | 5 | 0 |
+| People and Relationships | Friendship | topic | 25 | 214 | 0 | 0 |
+| People and Relationships | Family and Romantic Relationships | topic | 25 | 209 | 0 | 0 |
+| People and Relationships | Conflict and Communication | topic | 25 | 227 | 0 | 0 |
+| People and Relationships | Social Behaviour, First Impressions and Boundaries | topic | 25 | 217 | 0 | 0 |
 | Work and Career | Job Interviews and Recruitment | topic | 20 | 179 | 5 | 0 |
 | Work and Career | Workplace Communication and Remote Work | topic | 20 | 178 | 5 | 0 |
+| Work and Career | Career Development | topic | 25 | 210 | 0 | 0 |
+| Work and Career | Salaries and Benefits | topic | 25 | 208 | 0 | 0 |
+| Work and Career | Leadership, Teamwork and Productivity | topic | 25 | 220 | 0 | 0 |
+| Work and Career | Work-Life Balance and Workplace Conflicts | topic | 25 | 215 | 0 | 0 |
 | Business and Finance | Budgeting, Investment and Risk | topic | 20 | 188 | 5 | 0 |
 | Business and Finance | Marketing, Sales and Negotiation | topic | 20 | 182 | 5 | 0 |
 | Society and Modern Life | Social Issues and Urban Life | topic | 20 | 186 | 5 | 0 |

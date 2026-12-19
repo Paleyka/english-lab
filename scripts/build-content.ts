@@ -42,7 +42,13 @@ function counts(qs: Question[], words?: Word[]): TopicCounts {
 
 async function main() {
   const gcats = await loadDir<GCat>('content-src/grammar');
-  const vgroups = await loadDir<VGroup>('content-src/vocab');
+  // files may extend an existing group (same id): merge their topics
+  const vgroups: VGroup[] = [];
+  for (const g of await loadDir<VGroup>('content-src/vocab')) {
+    const existing = vgroups.find((x) => x.id === g.id);
+    if (existing) existing.topics.push(...g.topics);
+    else vgroups.push({ ...g, topics: [...g.topics] });
+  }
   fs.rmSync(OUT, { recursive: true, force: true });
   fs.mkdirSync(TOPICS_OUT, { recursive: true });
 
