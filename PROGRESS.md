@@ -2,7 +2,7 @@
 
 Actual state of the project. Content numbers come from `CONTENT_REPORT.md`, which is regenerated on every build.
 
-## Stage 1 — done (this release)
+## Stage 1 — done
 
 ### Platform
 - React 19 + TypeScript + Vite 8, Tailwind CSS 4, Framer Motion, Lucide, Zustand, IndexedDB (`idb-keyval`), Recharts, DnD Kit.
@@ -26,27 +26,31 @@ Actual state of the project. Content numbers come from `CONTENT_REPORT.md`, whic
 - 17 thematic vocabulary topics + phrasal verbs (3 sets), collocations (2 sets), commonly confused words (all 13 requested pairs), word formation, idioms, functional English — 554 lexical units with CEFR level, IPA, audio, part of speech, definition, Russian translation, two examples, collocations, synonyms, antonyms, typical mistakes and register.
 - 50 fixed full tests, 10 interactive texts (120–250 words), 544 discussion questions.
 
-## What is missing against the full brief (honest gap list)
+## Stage 2 — done (vocabulary volume)
+
+- **90 thematic vocabulary topics** (was 17) across everyday life, people, work, business, society, technology, psychology, nature and culture. Every word has CEFR level, IPA, part of speech, definition, Russian translation, two examples, collocations, synonyms/antonyms where they exist, register and, where useful, a typical mistake.
+- **306 unique phrasal verbs** in 11 sets (work & study, everyday life, relationships, travel, money, communication, problems, feelings & health, time & plans, home, business).
+- **509 unique collocations** in 15 sets (make, do & have, take/give/pay, get/keep/break/catch, adjective + noun, money, communication, time & daily life, environment & society, study & research, health & emotions, travel & leisure, work & careers, food & shopping, plus the original sets).
+- **3,096 lexical units** (unique per topic), 2,741 distinct words and expressions overall.
+- **23,789 vocabulary exercises** (each word × several mechanics + authored items); 35,029 playable exercises in total.
+- Validator: 0 errors, 0 warnings. Unit tests: 19/19 passed.
+
+## What is still missing against the full brief
 
 | Area | Now | Target | Gap |
 |---|---:|---:|---:|
-| Thematic vocabulary topics | 17 | 90 | 73 topics |
-| Lexical units | 554 | 3,000 | ~2,450 |
-| Phrasal verbs | 60 | 300 | 240 |
-| Collocations | 40 | 500 | 460 |
 | Authored grammar items | 2,208 | 10,000 | ~7,800 (playable variants: 9,647) |
-| Vocabulary questions | 5,118 | 8,000 | ~2,900 |
 | Interactive texts | 10 | 150 | 140 |
+| Distinct words overall (no repeats across topics) | 2,741 | 3,000 | 259 (per-topic count 3,096 meets the target) |
 | Practice per grammar subtopic | 9–30 items | 60 | see CONTENT_REPORT table |
 
 The engine, validator and report scale without code changes: every gap above is content work in `content-src/`.
 
 ## Next stages
 
-1. **Stage 2 — vocabulary volume**: remaining 73 thematic topics (25–40 words each, 8 exercises × 10 per topic), phrasal verbs to 300, collocations to 500.
-2. **Stage 3 — grammar depth**: bring every subtopic to ≥ 60 authored items and add 140 interactive texts (one per subtopic group).
-3. **Stage 4 — sync (optional)**: Supabase adapter. The store is already isolated in `src/store/useStore.ts` and persisted through a single storage adapter (`idbStorage`); adding a Supabase-backed storage plus auth is a drop-in change. Homework results could then be returned to the teacher.
-4. **Stage 5 — polish**: recorded audio for the most frequent words (currently browser speech synthesis), more illustrations, translations of explanations (optional).
+1. **Stage 3 — grammar depth**: bring every subtopic to ≥ 60 authored items and add 140 interactive texts (one per subtopic group).
+2. **Stage 4 — sync (optional)**: Supabase adapter. The store is already isolated in `src/store/useStore.ts` and persisted through a single storage adapter (`idbStorage`); adding a Supabase-backed storage plus auth is a drop-in change. Homework results could then be returned to the teacher.
+3. **Stage 5 — polish**: recorded audio for the most frequent words (currently browser speech synthesis), more illustrations, translations of explanations (optional).
 
 ## How to add content
 1. Edit or add a file in `content-src/grammar/` or `content-src/vocab/` (format documented at the top of `content-src/dsl.ts`).
