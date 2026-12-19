@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:29.367Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:40.923Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -16,7 +16,7 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:29.36
 | Vocabulary topics (thematic) | 90 | 49 | ❌ 41 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 11,974 | ✅ 0 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 11,975 | ✅ 0 |
 | Lexical units (all collections) | 3,000 | 1,354 | ❌ 1,646 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
@@ -30,7 +30,7 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:03:29.36
 | Mechanic | Count |
 |---|---:|
 | multiple_choice | 7957 |
-| fill_gap | 5046 |
+| fill_gap | 5047 |
 | correct_incorrect | 2055 |
 | find_mistake | 1988 |
 | click_option | 1673 |
@@ -276,7 +276,7 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Nature and Environment | Wildlife and Landscapes | topic | 25 | 220 | 0 | 0 |
 | Nature and Environment | Energy, Natural Resources and Extreme Weather | topic | 25 | 200 | 0 | 0 |
 | Culture and Media | Films, Series and the News | topic | 20 | 183 | 5 | 0 |
-| Culture and Media | Music | topic | 25 | 204 | 0 | 0 |
+| Culture and Media | Music | topic | 25 | 205 | 0 | 0 |
 | Culture and Media | Literature, Art and Design | topic | 25 | 218 | 0 | 0 |
 | Culture and Media | News, Journalism and Media Influence | topic | 25 | 209 | 0 | 0 |
 | Phrasal Verbs | Phrasal Verbs: Work and Study | phrasal | 20 | 171 | 5 | 0 |
@@ -346,5 +346,5 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 
 ## Validation
 
-- Errors: **1**
+- Errors: **0**
 - Warnings: **0**

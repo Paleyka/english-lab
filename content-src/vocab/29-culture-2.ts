@@ -31,7 +31,7 @@ export default vgroup({
         'festival|noun|B1|ˈfestɪvl|a large outdoor music event lasting several days|фестиваль|We camped at a music *festival*.|Glastonbury is a famous *festival*.|music festival|||n|',
         'cover version|noun|B2|ˈkʌvə ˌvɜːʃn|a new recording of a song by a different artist|кавер|It’s a *cover version* of a Beatles song.|I prefer the *cover version*.|||n|',
         'soundtrack|noun|B2|ˈsaʊndtræk|the music of a film|саундтрек|The film’s *soundtrack* won an award.|I listen to *soundtracks* while studying.|film soundtrack|score||n|',
-        'audience|noun|B1|ˈɔːdiəns|people watching or listening|публика|The *audience* sang along.|The band played to an audience of 50,000.|live audience|crowd||n|',
+        'audience|noun|B1|ˈɔːdiəns|people watching or listening|публика|The *audience* sang along.|The band played to an *audience* of 50,000.|live audience|crowd||n|',
         'encore|noun|B2|ˈɒŋkɔː|an extra song at the end because the audience wants more|выход на бис|The crowd shouted for an *encore*.|They played two songs as an *encore*.|||n|',
         'talented|adjective|B1|ˈtæləntɪd|having natural ability|талантливый|She’s a very *talented* singer.|He’s a *talented* musician.|highly talented|gifted|untalented|n|',
         'background music|noun|B1+|ˌbækɡraʊnd ˈmjuːzɪk|quiet music played while you do something else|фоновая музыка|I like *background music* when I work.|The café plays relaxing *background music*.|||n|',
