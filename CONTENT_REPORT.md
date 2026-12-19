@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:24:10.422Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:25:47.473Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -16,38 +16,38 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:24:10.42
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 21,294 | ✅ 0 |
-| Lexical units (all collections, unique per topic) | 3,000 | 2,627 | ❌ 373 |
-| Distinct words and expressions overall | 3,000 | 2,337 | ❌ 663 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 21,913 | ✅ 0 |
+| Lexical units (all collections, unique per topic) | 3,000 | 2,744 | ❌ 256 |
+| Distinct words and expressions overall | 3,000 | 2,449 | ❌ 551 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
-| Collocations | 500 | 40 | ❌ 460 |
+| Collocations | 500 | 157 | ❌ 343 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 787 | ✅ 0 |
+| Discussion questions | 500 | 796 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 12517 |
-| fill_gap | 8311 |
-| flashcard | 2627 |
-| correct_incorrect | 2162 |
-| find_mistake | 2094 |
-| click_option | 1779 |
-| drag_drop | 1673 |
-| matching | 754 |
+| multiple_choice | 12757 |
+| fill_gap | 8551 |
+| flashcard | 2744 |
+| correct_incorrect | 2169 |
+| find_mistake | 2100 |
+| click_option | 1785 |
+| drag_drop | 1679 |
+| matching | 775 |
 | transformation | 165 |
 | context_detective | 106 |
 | sorting | 87 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
+| odd_one_out | 10 |
 | interactive_text | 10 |
 | error_paragraph | 10 |
 | dialogue | 9 |
 | multi_select | 5 |
-| odd_one_out | 4 |
 | timed_challenge (mode over any items) | — |
 
 ## Grammar by subtopic
@@ -334,6 +334,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Phrasal Verbs | Phrasal Verbs: Study and Business | phrasal | 32 | 215 | 0 | 0 |
 | Collocations | Collocations: make, do, take, have, get | collocations | 20 | 175 | 5 | 0 |
 | Collocations | Collocations: Business and Work | collocations | 20 | 176 | 5 | 0 |
+| Collocations | Collocations with MAKE | collocations | 39 | 206 | 0 | 0 |
+| Collocations | Collocations with DO and HAVE | collocations | 39 | 207 | 0 | 0 |
+| Collocations | Collocations with TAKE, GIVE and PAY | collocations | 39 | 206 | 0 | 0 |
 | Commonly Confused Words | Commonly Confused Words | confused | 24 | 251 | 1 | 0 |
 | Word Formation | Prefixes, Suffixes and Word Families | formation | 20 | 229 | 5 | 0 |
 | Idioms and Functional English | Everyday and Business Idioms | idioms | 20 | 132 | 5 | 0 |
