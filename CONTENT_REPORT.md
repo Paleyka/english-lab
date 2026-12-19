@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:09:18.614Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:10:35.930Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:09:18.61
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 63 | ❌ 27 |
+| Vocabulary topics (thematic) | 90 | 66 | ❌ 24 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 14,715 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,704 | ❌ 1,296 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 15,269 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,779 | ❌ 1,221 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 682 | ✅ 0 |
+| Discussion questions | 500 | 691 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 9322 |
-| fill_gap | 5999 |
-| correct_incorrect | 2084 |
-| find_mistake | 2016 |
-| flashcard | 1704 |
-| click_option | 1701 |
-| drag_drop | 1595 |
-| matching | 545 |
+| multiple_choice | 9581 |
+| fill_gap | 6205 |
+| correct_incorrect | 2090 |
+| find_mistake | 2022 |
+| flashcard | 1779 |
+| click_option | 1707 |
+| drag_drop | 1601 |
+| matching | 562 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 69 |
+| sorting | 72 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -282,6 +282,9 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Technology and Science | Cybersecurity and Online Privacy | topic | 25 | 209 | 0 | 0 |
 | Technology and Science | Innovation, Science and Space | topic | 25 | 226 | 0 | 0 |
 | Technology and Science | Automation and the Future of Work | topic | 25 | 207 | 0 | 0 |
+| Technology and Science | Gadgets and Devices | topic | 25 | 192 | 0 | 0 |
+| Technology and Science | Internet and Online Services | topic | 25 | 188 | 0 | 0 |
+| Technology and Science | Gaming and Smart Technology | topic | 25 | 174 | 0 | 0 |
 | Psychology and Personal Development | Motivation, Stress and Personal Growth | topic | 20 | 188 | 5 | 0 |
 | Psychology and Personal Development | Happiness and Wellbeing | topic | 25 | 232 | 0 | 0 |
 | Psychology and Personal Development | Success, Failure and Decision-making | topic | 25 | 211 | 0 | 0 |
