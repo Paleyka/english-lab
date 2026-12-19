@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:32:25.471Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:34:28.077Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -14,14 +14,14 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:32:25.47
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
 | Vocabulary topics (thematic) | 90 | 90 | ✅ 0 |
-| Grammar questions — authored items | 10,000 | 3,778 | ❌ 6,222 |
-| Grammar questions — playable variants | 10,000 | 17,589 | ✅ 0 |
+| Grammar questions — authored items | 10,000 | 4,002 | ❌ 5,998 |
+| Grammar questions — playable variants | 10,000 | 18,663 | ✅ 0 |
 | Vocabulary questions (per word × mechanic + authored) | 8,000 | 23,789 | ✅ 0 |
 | Lexical units (all collections, unique per topic) | 3,000 | 3,096 | ✅ 0 |
 | Distinct words and expressions overall | 3,000 | 2,741 | ❌ 259 |
 | Phrasal verbs | 300 | 306 | ✅ 0 |
 | Collocations | 500 | 509 | ✅ 0 |
-| Interactive texts | 150 | 42 | ❌ 108 |
+| Interactive texts | 150 | 47 | ❌ 103 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
 | Discussion questions | 500 | 829 | ✅ 0 |
@@ -30,19 +30,19 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T17:32:25.47
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 14713 |
-| fill_gap | 10508 |
-| correct_incorrect | 3648 |
-| find_mistake | 3574 |
+| multiple_choice | 14877 |
+| fill_gap | 10672 |
+| correct_incorrect | 3842 |
+| find_mistake | 3768 |
+| click_option | 3201 |
 | flashcard | 3096 |
-| click_option | 3037 |
-| drag_drop | 2931 |
+| drag_drop | 3095 |
 | matching | 841 |
-| transformation | 239 |
+| transformation | 249 |
 | context_detective | 106 |
 | sorting | 87 |
-| sentence_builder | 70 |
-| interactive_text | 42 |
+| sentence_builder | 85 |
+| interactive_text | 47 |
 | odd_one_out | 32 |
 | meaning_difference | 23 |
 | error_paragraph | 10 |
@@ -93,11 +93,11 @@ Minimum per subtopic in the brief: 6 practice exercises × 8–12 questions (≈
 | Modal Verbs | Must and Have to | B1 | 60 | 275 | 0 |
 | Modal Verbs | Mustn't vs Don't Have to | B1 | 58 | 267 | 2 |
 | Modal Verbs | Should and Ought to | B1 | 58 | 268 | 2 |
-| Modal Verbs | May, Might and Could | B1 | 13 | 56 | 47 |
-| Modal Verbs | Modal Verbs of Deduction | B2 | 18 | 72 | 42 |
-| Modal Verbs | Modal Verbs of Obligation | B1+ | 14 | 58 | 46 |
-| Modal Verbs | Modal Verbs of Permission | B1 | 13 | 57 | 47 |
-| Modal Verbs | Modal Verbs of Possibility | B1+ | 11 | 54 | 49 |
+| Modal Verbs | May, Might and Could | B1 | 57 | 266 | 3 |
+| Modal Verbs | Modal Verbs of Deduction | B2 | 64 | 294 | 0 |
+| Modal Verbs | Modal Verbs of Obligation | B1+ | 58 | 268 | 2 |
+| Modal Verbs | Modal Verbs of Permission | B1 | 57 | 267 | 3 |
+| Modal Verbs | Modal Verbs of Possibility | B1+ | 57 | 276 | 3 |
 | Modal Verbs | Should Have Done | B1+ | 14 | 58 | 46 |
 | Modal Verbs | Could Have Done | B2 | 13 | 56 | 47 |
 | Modal Verbs | Must Have Done | B2 | 11 | 49 | 49 |
