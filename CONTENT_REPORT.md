@@ -1,6 +1,6 @@
 # CONTENT_REPORT
 
-_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:05:21.697Z. Do not edit by hand._
+_Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:06:49.248Z. Do not edit by hand._
 
 ## How things are counted
 
@@ -13,33 +13,33 @@ _Generated automatically by `scripts/build-content.ts` on 2026-12-19T10:05:21.69
 | Content | Target | Actual | Missing |
 |---|---:|---:|---:|
 | Grammar subtopics | 150 | 168 | ✅ 0 |
-| Vocabulary topics (thematic) | 90 | 53 | ❌ 37 |
+| Vocabulary topics (thematic) | 90 | 57 | ❌ 33 |
 | Grammar questions — authored items | 10,000 | 2,208 | ❌ 7,792 |
 | Grammar questions — playable variants | 10,000 | 9,647 | ❌ 353 |
-| Vocabulary questions (per word × mechanic + authored) | 8,000 | 12,792 | ✅ 0 |
-| Lexical units (all collections) | 3,000 | 1,454 | ❌ 1,546 |
+| Vocabulary questions (per word × mechanic + authored) | 8,000 | 13,550 | ✅ 0 |
+| Lexical units (all collections) | 3,000 | 1,554 | ❌ 1,446 |
 | Phrasal verbs | 300 | 60 | ❌ 240 |
 | Collocations | 500 | 40 | ❌ 460 |
 | Interactive texts | 150 | 10 | ❌ 140 |
 | Full tests | 50 | 50 | ✅ 0 |
 | Exercise mechanics (incl. Timed Challenge mode) | 18 | 19 | ✅ 0 |
-| Discussion questions | 500 | 652 | ✅ 0 |
+| Discussion questions | 500 | 664 | ✅ 0 |
 
 ## Exercises by mechanic (playable variants)
 
 | Mechanic | Count |
 |---|---:|
-| multiple_choice | 8379 |
-| fill_gap | 5318 |
-| correct_incorrect | 2064 |
-| find_mistake | 1996 |
-| click_option | 1681 |
-| drag_drop | 1575 |
-| flashcard | 1454 |
-| matching | 481 |
+| multiple_choice | 8748 |
+| fill_gap | 5588 |
+| correct_incorrect | 2072 |
+| find_mistake | 2004 |
+| click_option | 1689 |
+| drag_drop | 1583 |
+| flashcard | 1554 |
+| matching | 506 |
 | transformation | 165 |
 | context_detective | 106 |
-| sorting | 64 |
+| sorting | 66 |
 | sentence_builder | 58 |
 | meaning_difference | 23 |
 | interactive_text | 10 |
@@ -256,6 +256,10 @@ Minimum in the brief: 25–40 lexical units and 8 exercises × 10 tasks (80) per
 | Work and Career | Salaries and Benefits | topic | 25 | 208 | 0 | 0 |
 | Work and Career | Leadership, Teamwork and Productivity | topic | 25 | 220 | 0 | 0 |
 | Work and Career | Work-Life Balance and Workplace Conflicts | topic | 25 | 215 | 0 | 0 |
+| Work and Career | Jobs and Professions | topic | 25 | 198 | 0 | 0 |
+| Work and Career | Meetings and Presentations | topic | 25 | 196 | 0 | 0 |
+| Work and Career | Emails and Phone Calls | topic | 25 | 188 | 0 | 0 |
+| Work and Career | Office Life | topic | 25 | 176 | 0 | 0 |
 | Business and Finance | Budgeting, Investment and Risk | topic | 20 | 188 | 5 | 0 |
 | Business and Finance | Marketing, Sales and Negotiation | topic | 20 | 182 | 5 | 0 |
 | Business and Finance | Money and Banking | topic | 25 | 215 | 0 | 0 |
